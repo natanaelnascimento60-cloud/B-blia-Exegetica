@@ -1,0 +1,97 @@
+{
+  "id": "ot_genesis_1_introduction",
+  "schema_version": "1.0",
+  "content_type": "chapter_introduction",
+  "book": {
+    "name_pt": "Gênesis",
+    "testament": "old"
+  },
+  "chapter": 1,
+  "title": "Gênesis 1 — A criação dos céus e da terra",
+  "editorial_metadata": {
+    "language": "pt-BR",
+    "academic_level": "avançado",
+    "review_status": "Exemplo de modelo: substitua pelo seu conteúdo."
+  },
+  "summary": [
+    "Abre a Bíblia com a criação por meio da palavra de Deus.",
+    "Estrutura em sete dias, com ritmo e repetições deliberadas.",
+    "O ser humano é criado à imagem de Deus (Gênesis 1:26–28)."
+  ],
+  "sections": [
+    {
+      "id": "context",
+      "title": "Contexto e lugar no livro",
+      "content": [
+        "Primeiro capítulo de Gênesis e da Torá, Gênesis 1:1–2:3 forma uma unidade narrativa que antecede a história do jardim (Gênesis 2:4 em diante).",
+        "Use quantos parágrafos precisar. Hebraico no meio do texto é reconhecido sozinho: בְּרֵאשִׁית (bərēʾšît), “no princípio”."
+      ]
+    },
+    {
+      "id": "outline",
+      "title": "Estrutura do capítulo",
+      "items": [
+        {
+          "label": "Título e condição inicial",
+          "reference": "Gênesis 1:1–2",
+          "description": "Afirmação da criação e descrição da terra “sem forma e vazia”."
+        },
+        {
+          "label": "Dias 1 a 3",
+          "reference": "Gênesis 1:3–13",
+          "description": "Separações: luz e trevas, águas e firmamento, terra e mar."
+        },
+        {
+          "label": "Dias 4 a 6",
+          "reference": "Gênesis 1:14–31",
+          "description": "Preenchimento dos espaços criados nos primeiros dias."
+        }
+      ]
+    },
+    {
+      "id": "key_terms",
+      "title": "Termos-chave no original",
+      "items": [
+        {
+          "label": "בָּרָא (bārāʾ)",
+          "description": "“Criar”. Tem Deus como sujeito exclusivo no Antigo Testamento; veja Gênesis 1:1, 1:21 e 1:27."
+        }
+      ]
+    },
+    {
+      "id": "theology",
+      "title": "Teologia do capítulo",
+      "content": [
+        "Deus cria por sua palavra, e a criação é declarada “boa”."
+      ]
+    },
+    {
+      "id": "cross_references",
+      "title": "Passagens relacionadas",
+      "cross_references": [
+        {
+          "theme": "Criação pela palavra",
+          "book_references": [
+            "Gênesis 1:3"
+          ],
+          "related": [
+            "Salmos 33:6",
+            "João 1:1–3",
+            "Hebreus 11:3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "questions",
+      "title": "Questões para estudo",
+      "questions": [
+        {
+          "question": "Como entender a relação entre Gênesis 1:1 e 1:2?",
+          "reference": "Gênesis 1:1–2",
+          "field": "Sintaxe hebraica"
+        }
+      ]
+    }
+  ]
+}
