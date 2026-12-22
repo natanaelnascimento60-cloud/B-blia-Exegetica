@@ -1,0 +1,246 @@
+{
+  "id": "ot_genesis_introduction_conservative_revised",
+  "schema_version": "1.0",
+  "content_type": "book_introduction",
+  "book": {
+    "name": "Gênesis",
+    "hebrew_name": "בְּרֵאשִׁית",
+    "hebrew_transliteration": "Bərēʾšît",
+    "greek_name": "Γένεσις",
+    "greek_transliteration": "Génesis",
+    "testament": "Antigo Testamento",
+    "canonical_section": "Torá / Pentateuco",
+    "chapters": 50,
+    "primary_language": "Hebraico bíblico"
+  },
+  "editorial_metadata": {
+    "language": "pt-BR",
+    "perspective": "Evangélica conservadora, explicitamente identificada",
+    "method": "Exposição teológica e literária com distinção entre dados textuais, reconstruções históricas e interpretações confessionais",
+    "status": "Versão revisada para comparação com a introdução acadêmica de orientação histórico-crítica do BibliaTheo",
+    "revision_policy": "Correção de erros factuais, linguísticos e referenciais; qualificação de afirmações controversas; preservação da perspectiva teológica do texto-base.",
+    "source_title": "Foco e desenvolvimento no Antigo Testamento",
+    "source_author": "Carlos Osvaldo Cardoso Pinto"
+  },
+  "sections": [
+    {
+      "id": "title",
+      "heading": "Título",
+      "content": [
+        "O título português Gênesis deriva do título grego Γένεσις (Génesis), adotado na tradição da Septuaginta. O substantivo grego génesis pode designar origem, nascimento, geração ou acontecimento de uma origem. A forma βίβλος γενέσεως (bíblos genéseōs, “livro da origem/geração”) aparece em Gênesis 2.4 na Septuaginta, e não em Gênesis 2.3. A expressão também possui paralelo no próprio texto hebraico, em construções com תּוֹלְדוֹת (tôledôt, “gerações”, “descendência” ou “relato”).",
+        "Na tradição judaica, o livro é designado pela primeira palavra do texto hebraico: בְּרֵאשִׁית (Bərēʾšît, “no princípio” ou “no começo”), de Gênesis 1.1. Embora “Gênesis” não resuma todos os temas do livro, o título é apropriado porque a obra trata de origens: do cosmos, da humanidade, do pecado e de suas consequências, das nações e, finalmente, da família de Abraão, por meio da qual a bênção divina alcançaria os povos."
+      ]
+    },
+    {
+      "id": "date_authorship",
+      "heading": "Data e autoria",
+      "content": [
+        "A tradição judaica e cristã atribuiu historicamente a Moisés papel fundamental na origem do Pentateuco. Na leitura conservadora, Moisés é considerado autor ou responsável principal pela composição do conjunto, podendo ter utilizado tradições, genealogias e materiais anteriores, sob inspiração divina. Gênesis, entretanto, não identifica explicitamente seu autor humano; por isso, a atribuição mosaica é uma posição tradicional e teológica, não uma declaração explícita do próprio livro.",
+        "A investigação histórico-crítica moderna desenvolveu diferentes modelos para explicar a formação do Pentateuco. Em meados do século XVIII, Jean Astruc propôs que determinadas diferenças de vocabulário, especialmente o emprego de diferentes designações divinas, poderiam indicar o uso de fontes anteriores por trás de Gênesis. A pesquisa posterior desenvolveu modelos documentários mais complexos. No século XIX, Karl Heinrich Graf, Abraham Kuenen e Julius Wellhausen contribuíram, em etapas distintas, para a formulação e popularização de modelos que distinguiam materiais tradicionalmente designados J, E, D e P. A ordem, a datação, a extensão e até a existência independente dessas fontes são discutidas; a hipótese documentária clássica não representa hoje uma explicação universalmente aceita em todos os seus detalhes.",
+        "Hermann Gunkel contribuiu decisivamente para a crítica das formas e para o estudo das unidades narrativas, dos gêneros e das tradições transmitidas antes de sua configuração literária final. Sua abordagem não simplesmente eliminou as questões documentárias, mas deslocou parte da atenção para a história das formas e para a transmissão das tradições. A pesquisa contemporânea inclui modelos documentários revisados, hipóteses suplementares, abordagens fragmentárias e propostas que enfatizam a composição literária e a história da transmissão.",
+        "A defesa conservadora da autoria mosaica costuma apresentar argumentos relacionados à tradição canônica, à unidade temática, à antiguidade de costumes e à possibilidade de uso de fontes anteriores. Esses argumentos merecem exposição, mas devem ser avaliados individualmente. A existência arqueologicamente atestada de povos ou personagens mencionados em outros textos bíblicos — como os hititas ou Belsazar — pode corrigir alegações históricas específicas, mas não demonstra, por si só, que Moisés escreveu Gênesis. Da mesma forma, o uso de mais de um nome divino não constitui isoladamente prova de múltiplos autores nem refutação conclusiva de hipóteses de fontes.",
+        "Paralelos entre costumes patriarcais e documentos do antigo Oriente Próximo podem iluminar o ambiente social e jurídico das narrativas. Contudo, a semelhança de costumes não estabelece automaticamente uma data de composição no segundo milênio a.C.; é necessário considerar a data dos documentos comparados, sua proveniência, sua relação cultural e a possibilidade de continuidade de práticas ao longo do tempo.",
+        "O Novo Testamento associa Moisés à Lei e ao Pentateuco em diversas passagens (por exemplo, Mt 19.7–8; Mc 12.26; Jo 5.46; 7.19; At 3.22; Rm 10.5). A interpretação dessas referências é central para a discussão teológica da autoria mosaica. Ainda assim, é preciso distinguir entre a atribuição tradicional do conjunto da Lei a Moisés, a função de Moisés como autoridade mediadora da Torá e a questão histórico-literária da composição final de cada livro. Na perspectiva confessional conservadora, a composição mosaica pode ser sustentada sem ignorar a existência de fontes, tradições e processos editoriais."
+      ]
+    },
+    {
+      "id": "literary_characteristics",
+      "heading": "Características literárias",
+      "subsections": [
+        {
+          "heading": "Forma e estrutura",
+          "content": [
+            "Uma das marcas estruturais mais importantes de Gênesis é a fórmula hebraica אֵלֶּה תּוֹלְדוֹת (ʾēlleh tôledôt, “estas são as gerações”, “este é o relato de” ou expressão equivalente). Ela aparece em pontos estratégicos e organiza o livro por meio de genealogias e narrativas relacionadas a pessoas ou linhagens. A palavra תּוֹלְדוֹת (tôledôt) deriva da raiz ילד (y-l-d, “gerar”, “dar à luz”) e seu sentido contextual pode abranger descendência ou o relato do que procede de alguém ou de algo.",
+            "As ocorrências principais da fórmula são geralmente identificadas em Gênesis 2.4; 5.1; 6.9; 10.1; 11.10; 11.27; 25.12; 25.19; 36.1; 36.9 e 37.2, embora a contagem de unidades dependa de se tratar 36.1 e 36.9 como títulos de seções distintas ou como duplicação editorial relacionada à genealogia de Esaú. Por isso, a afirmação tradicional de “dez tôledôt” requer explicitação do critério adotado, em vez de ser apresentada como contagem indiscutível.",
+            "Uma divisão ampla e útil distingue a história primeva (Gn 1–11) e a história patriarcal (Gn 12–50). A transição literária para a história de Abraão começa em Gênesis 11.27, com a fórmula referente a Terá, e a narrativa do chamado de Abraão aparece em 12.1–3. A fórmula de Gênesis 2.4 funciona como dobradiça literária entre o relato da criação e a narrativa do jardim.",
+            "O arranjo das genealogias frequentemente apresenta primeiro linhagens que não permanecerão no foco principal da narrativa e depois concentra a atenção na linhagem que seguirá o desenvolvimento da promessa: Caim e Sete (Gn 4), os filhos de Noé (Gn 10), Ismael e Isaque (Gn 25), Esaú e Jacó (Gn 36–37). Esse padrão contribui para a progressão narrativa e para a organização temática do livro. Ele pode sustentar uma leitura de unidade literária, embora não constitua, isoladamente, prova conclusiva de autoria única ou de ausência de processos composicionais."
+          ]
+        },
+        {
+          "heading": "Estilo",
+          "content": [
+            "Gênesis é predominantemente composto em prosa narrativa, com passagens poéticas ou poeticamente elaboradas, como a bênção de Jacó em Gênesis 49.1–27. A narrativa utiliza repetição, paralelismo, diálogos, genealogias, cenas-tipo, ironia, antecipação e jogos de palavras. Em Gênesis 1, a repetição de fórmulas e a organização em dias produzem ritmo e coesão. Em Gênesis 11.1–9, a narrativa da torre de Babel apresenta correspondências e inversões que podem ser analisadas como estrutura concêntrica ou espelhada, embora a delimitação exata dos elementos varie entre intérpretes.",
+            "O texto contém jogos sonoros e associações etimológicas. Em Gênesis 4.12 e 4.14, Caim é descrito como נָע וָנָד (nāʿ wā-nād, “errante e fugitivo”); em Gênesis 4.16, o nome da terra de Node é נוֹד (Nôd). A relação sonora entre os termos é literariamente significativa, mas não se deve afirmar que o nome Node significa simplesmente “vagar” como se fosse uma definição lexical incontestável. Também há associações narrativas entre nomes e acontecimentos, como Jacó (יַעֲקֹב, Yaʿăqōb) e Perez (פֶּרֶץ, Péreṣ), cuja explicação deve considerar o jogo literário e a etimologia histórica sem confundi-los.",
+            "O número sete e seus múltiplos aparecem em passagens importantes, sobretudo na estrutura da criação, nas genealogias e em determinados discursos e episódios. O número dez também é relevante em listas genealógicas e na organização tradicional das fórmulas tôledôt. Tais padrões podem indicar elaboração literária e intenção simbólica; cada ocorrência, porém, deve ser analisada em seu contexto, sem pressupor que toda sequência numérica tenha necessariamente o mesmo valor simbólico."
+          ]
+        },
+        {
+          "heading": "Mensagem central",
+          "content": [
+            "A partir de uma leitura teológica conservadora, Gênesis apresenta a eleição e a formação da família pactual de Abraão no contexto mais amplo do propósito do Criador para a humanidade. O livro descreve o conflito entre a bondade da criação e a rebeldia das criaturas, mostrando que o juízo divino é acompanhado por atos de preservação, misericórdia e promessa. A linhagem de Abraão é escolhida não como fim em si mesma, mas como instrumento pelo qual a bênção divina se destina a alcançar as famílias da terra (Gn 12.1–3). Esta formulação é uma síntese teológica confessional, não uma tradução literal de um único versículo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "theology",
+      "heading": "A teologia de Gênesis",
+      "subsections": [
+        {
+          "heading": "A pessoa e o caráter de Deus",
+          "content": [
+            "Deus é poderoso. Seu poder é apresentado na criação e ordenação do cosmos (Gn 1–2), no juízo do Dilúvio (Gn 6–8), na dispersão de Babel (Gn 11), no nascimento de Isaque apesar da esterilidade e da idade avançada de Abraão e Sara (Gn 18; 21) e na preservação da família de Jacó por meio de José (Gn 37–50). Gênesis 50.20 oferece uma síntese importante da providência divina: a intenção maléfica dos irmãos de José é contraposta à intenção benevolente de Deus, que conduz os acontecimentos à preservação de muitas vidas.",
+            "Deus é justo. A justiça divina é demonstrada narrativamente na ordem dada ao ser humano (Gn 2.16–17), nas consequências da desobediência (Gn 3), no julgamento de Caim (Gn 4), no Dilúvio (Gn 6–9), na destruição de Sodoma (Gn 18–19) e no juízo sobre Er e Onã (Gn 38.6–10). A interpretação desses episódios deve respeitar suas particularidades literárias e históricas, evitando reduzir todos os juízos a uma única fórmula explicativa.",
+            "Deus é gracioso. A iniciativa divina após a transgressão (Gn 3.8–21), a preservação de Noé (Gn 6.8; 8.1), o livramento de Ló (Gn 19), a provisão no episódio de Isaque (Gn 22), a eleição de Jacó (Gn 25.19–23) e a preservação da família por meio de José manifestam a misericórdia divina. A leitura cristã pode relacionar esses temas à teologia da graça desenvolvida posteriormente no cânon, desde que se reconheça o desenvolvimento progressivo da revelação.",
+            "Deus é único e soberano. Gênesis apresenta o Criador como anterior e independente do cosmos, soberano sobre os astros, as águas e os seres vivos. Em seu contexto do antigo Oriente Próximo, o relato pode ser lido como afirmação teológica que contrasta com concepções nas quais elementos da natureza recebem estatuto divino. Essa dimensão polêmica é uma interpretação plausível e influente, mas não deve ser tratada como se cada detalhe do texto tivesse sido escrito exclusivamente para refutar um mito específico."
+          ]
+        },
+        {
+          "heading": "A administração dos propósitos divinos",
+          "content": [
+            "Uma leitura teológica abrangente de Gênesis pode acompanhar quatro linhas: a permissão soberana da existência de agentes morais e da possibilidade de desobediência; o juízo divino contra o pecado; a preservação de pessoas e linhagens no curso da história; e a promessa de bênção que se concentra na família de Abraão e se dirige às nações. Essa organização é uma síntese sistemática do conteúdo narrativo, não uma lista formal apresentada pelo próprio livro."
+          ],
+          "subsections": [
+            {
+              "heading": "A permissão do mal e a responsabilidade humana",
+              "content": [
+                "Gênesis não oferece uma exposição filosófica sistemática sobre a origem metafísica do mal. A narrativa apresenta a possibilidade da desobediência no contexto da ordem divina (Gn 2.16–17), a atuação da serpente (Gn 3) e a responsabilidade humana pelas escolhas realizadas. A afirmação de que Deus decretou permitir o mal pertence a uma formulação teológica posterior construída a partir de várias passagens; deve ser identificada como inferência doutrinária, e não como declaração explícita de Gênesis.",
+                "O conflito narrativo se amplia: aparece na relação entre Caim e Abel (Gn 4), na corrupção generalizada anterior ao Dilúvio (Gn 6), na desordem pós-diluviana (Gn 9) e na rebeldia de Babel (Gn 11). A tensão entre a vontade humana e a ordem divina também atravessa as narrativas patriarcais, nas quais os personagens escolhidos demonstram falhas morais e dependência da promessa."
+              ]
+            },
+            {
+              "heading": "Juízo e promessa de vitória sobre o mal",
+              "content": [
+                "Gênesis apresenta juízos divinos desde o jardim até as narrativas patriarcais. Gênesis 3.15 anuncia inimizade entre a serpente e a mulher, entre suas descendências, e inclui a imagem de ferimento na cabeça e no calcanhar. Na leitura cristã canônica, o versículo foi tradicionalmente interpretado como protoevangelho e relacionado à vitória messiânica sobre o mal. No plano literário imediato, porém, é necessário analisar primeiro o sentido da imagem no contexto da narrativa e só depois expor sua recepção teológica posterior.",
+                "O juízo não elimina a misericórdia: a narrativa combina consequências da transgressão com preservação e continuidade da vida. A promessa de vitória sobre o mal permanece em desenvolvimento ao longo de Gênesis, sem alcançar dentro do livro uma resolução final."
+              ]
+            },
+            {
+              "heading": "Preservação da linhagem e dos eleitos",
+              "content": [
+                "A substituição de Abel por Sete (Gn 4.25–26), a preservação de Noé e sua família (Gn 6–9), o chamado de Abraão (Gn 12.1–3), a continuidade da promessa por Isaque e Jacó e a preservação da família por meio de José podem ser lidos como etapas da história da promessa. O vocabulário de eleição e linhagem deve ser empregado com atenção ao contexto de cada episódio, evitando sugerir que todos os personagens preservados tenham exatamente a mesma função teológica."
+              ]
+            },
+            {
+              "heading": "A bênção destinada às nações",
+              "content": [
+                "A bênção é um tema estruturante desde Gênesis 1.28. Após a ruptura introduzida pelo pecado, bênção e maldição passam a coexistir na história humana. A aliança com Noé (Gn 9.1–17) reafirma a preservação da vida e da ordem criada. A narrativa genealógica conduz a Abraão, a quem é prometido que nele e em sua descendência seriam abençoadas as famílias da terra (Gn 12.1–3; 15; 17). A promessa é desenvolvida nas histórias de Isaque, Jacó e seus filhos. Na leitura cristã canônica, esse horizonte é relacionado à missão universal de Deus, sem apagar o sentido histórico da promessa para Abraão e sua família."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "argument_development",
+      "heading": "Argumento básico e desenvolvimento",
+      "content": [
+        "Gênesis é um livro de origens, mas sua narrativa não se limita a explicar o começo do universo ou da humanidade. Ela conecta a história primeva à história de uma família específica, mostrando como a promessa divina passa a organizar a narrativa em torno de Abraão e de seus descendentes. A fórmula tôledôt constitui um dos principais recursos de organização do livro.",
+        "Gênesis 1.1–2.3 apresenta Deus como Criador e descreve a ordem e a bondade da criação. Gênesis 2.4–3.24 concentra-se no ser humano no jardim, na transgressão e em suas consequências. Gênesis 4.1–6.8 acompanha a expansão da violência e da corrupção humana, enquanto Gênesis 6.9–9.29 narra o Dilúvio, a preservação de Noé e a renovação da ordem. Gênesis 10.1–11.26 apresenta a dispersão das nações e a genealogia que conduz a Terá.",
+        "Gênesis 11.27–25.11 acompanha Terá e, sobretudo, Abraão, cuja história se desenvolve em torno do chamado, da promessa, da aliança, da fé e de suas falhas. Gênesis 25.12–18 registra a descendência de Ismael. Gênesis 25.19–35.29 acompanha Isaque e Jacó, incluindo conflitos familiares, engano, reconciliação e renovação da promessa. Gênesis 36 apresenta a genealogia de Esaú e o desenvolvimento de Edom. Gênesis 37–50 concentra-se em José e na preservação da família de Jacó no Egito.",
+        "O livro termina com a morte de José no Egito (Gn 50.22–26). A conclusão deixa a família de Israel fora da terra prometida e prepara a continuidade narrativa em Êxodo. Na leitura teológica cristã, a promessa de bênção às nações e a expectativa de vitória sobre o mal permanecem abertas para o desenvolvimento posterior do cânon."
+      ]
+    },
+    {
+      "id": "theological_summary",
+      "heading": "Síntese teológica",
+      "content": [
+        "Gênesis articula criação, vocação humana, pecado, juízo, preservação, aliança e bênção. O Deus que cria e ordena o mundo também julga a violência e a rebeldia, preserva a vida e chama uma família para que, por meio dela, a bênção alcance os povos. A família escolhida não é apresentada como moralmente impecável: suas falhas ressaltam a dependência da promessa e da ação divina. O final no Egito mantém a narrativa em movimento e conduz o leitor à continuação da história em Êxodo."
+      ]
+    },
+    {
+      "id": "academic_cautions",
+      "heading": "Questões que exigem cautela acadêmica",
+      "content": [
+        "A autoria mosaica deve ser identificada como posição tradicional e confessional, distinguindo-a da reconstrução histórico-crítica da formação do Pentateuco.",
+        "A hipótese documentária clássica, suas revisões e os modelos alternativos devem ser apresentados com suas diferenças, sem caricaturar a pesquisa crítica nem presumir que todos os estudiosos aceitam o mesmo modelo.",
+        "Paralelos do antigo Oriente Próximo contextualizam textos bíblicos, mas não provam automaticamente dependência literária, identidade de propósito ou data de composição.",
+        "Padrões numéricos, quiasmos e jogos de palavras devem ser demonstrados a partir do texto e não usados como prova isolada de autoria ou unidade composicional.",
+        "A leitura cristológica de Gênesis 3.15 e de outras promessas deve ser distinguida da análise lexical, gramatical e literária do sentido imediato.",
+        "As referências bíblicas e transliterações devem ser verificadas em edição crítica e em léxicos reconhecidos antes de qualquer publicação definitiva."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "author": "Wenham, Gordon J.",
+      "title": "Genesis 1–15",
+      "series": "Word Biblical Commentary, vol. 1",
+      "publisher": "Word Books",
+      "year": 1987,
+      "category": "Comentário exegético"
+    },
+    {
+      "author": "Wenham, Gordon J.",
+      "title": "Genesis 16–50",
+      "series": "Word Biblical Commentary, vol. 2",
+      "publisher": "Word Books",
+      "year": 1994,
+      "category": "Comentário exegético"
+    },
+    {
+      "author": "Sarna, Nahum M.",
+      "title": "Genesis",
+      "series": "The JPS Torah Commentary",
+      "publisher": "Jewish Publication Society",
+      "year": 1989,
+      "category": "Comentário judaico"
+    },
+    {
+      "author": "Arnold, Bill T.",
+      "title": "Genesis",
+      "series": "New Cambridge Bible Commentary",
+      "publisher": "Cambridge University Press",
+      "year": 2009,
+      "category": "Comentário acadêmico"
+    },
+    {
+      "author": "Carr, David M.",
+      "title": "The Formation of Genesis 1–11: Biblical and Other Precursors",
+      "publisher": "Oxford University Press",
+      "year": 2020,
+      "category": "Composição e história literária"
+    },
+    {
+      "author": "Tov, Emanuel",
+      "title": "Textual Criticism of the Hebrew Bible",
+      "edition": "3rd edition",
+      "publisher": "Fortress Press",
+      "year": 2012,
+      "category": "Crítica textual"
+    },
+    {
+      "author": "Waltke, Bruce K.; Fredricks, Cathi J.",
+      "title": "Genesis: A Commentary",
+      "publisher": "Zondervan",
+      "year": 2001,
+      "category": "Comentário evangélico"
+    },
+    {
+      "author": "Hamilton, Victor P.",
+      "title": "The Book of Genesis: Chapters 1–17",
+      "series": "The New International Commentary on the Old Testament",
+      "publisher": "Eerdmans",
+      "year": 1990,
+      "category": "Comentário exegético"
+    },
+    {
+      "author": "Hamilton, Victor P.",
+      "title": "The Book of Genesis: Chapters 18–50",
+      "series": "The New International Commentary on the Old Testament",
+      "publisher": "Eerdmans",
+      "year": 1995,
+      "category": "Comentário exegético"
+    }
+  ],
+  "comparison_notes": {
+    "companion_document": "ot_genesis_introduction",
+    "purpose": "Manter duas abordagens identificáveis para comparação no BibliaTheo.",
+    "distinction": [
+      "A introdução acadêmica principal apresenta as questões histórico-literárias de modo crítico e plural.",
+      "Esta introdução revisada preserva a perspectiva evangélica conservadora e a síntese teológica do texto-base.",
+      "As duas abordagens devem permanecer separadas e identificadas, sem fundir posições divergentes em uma falsa neutralidade."
+    ]
+  },
+  "document_metadata": {
+    "title": "Foco e desenvolvimento no Antigo Testamento",
+    "author": "Carlos Osvaldo Cardoso Pinto"
+  },
+  "summary": [
+    "Gênesis apresenta a criação do cosmos e da humanidade, a entrada do pecado e a expansão da violência, situando a história humana diante da justiça e da misericórdia do Criador.",
+    "A fórmula hebraica tôledôt organiza genealogias e narrativas, conduzindo a narrativa da história primeva à história dos patriarcas.",
+    "A promessa feita a Abraão estabelece uma linhagem pactual por meio da qual a bênção divina se destina a alcançar as famílias da terra.",
+    "As narrativas patriarcais mostram personagens escolhidos com falhas reais, ressaltando a dependência da promessa e da providência divina.",
+    "A perspectiva conservadora preserva a atribuição tradicional de papel autoral a Moisés, mas distingue essa convicção teológica das reconstruções histórico-críticas sobre a formação do Pentateuco."
+  ]
+}
