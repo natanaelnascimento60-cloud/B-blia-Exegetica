@@ -1,0 +1,635 @@
+{
+  "id": "ot_genesis_introduction",
+  "schema_version": "1.0",
+  "content_type": "book_introduction",
+  "book": {
+    "name_pt": "Gênesis",
+    "name_hebrew": "בְּרֵאשִׁית",
+    "name_hebrew_transliteration": "Bərēʾšît",
+    "name_greek": "Γένεσις",
+    "name_greek_transliteration": "Génesis",
+    "testament": "old",
+    "canonical_section": "Torá / Pentateuco",
+    "chapter_count": 50,
+    "primary_language": "hebrew"
+  },
+  "editorial_metadata": {
+    "language": "pt-BR",
+    "academic_level": "avançado",
+    "textual_basis": "Texto Hebraico Massorético, com consideração de testemunhos textuais antigos quando pertinentes",
+    "areas": [
+      "introdução bíblica",
+      "filologia hebraica",
+      "crítica textual",
+      "crítica literária",
+      "história do antigo Oriente Próximo",
+      "teologia bíblica"
+    ],
+    "review_status": "conteúdo introdutório; requer revisão bibliográfica e editorial antes de publicação definitiva"
+  },
+  "sections": [
+    {
+      "id": "presentation",
+      "title": "1. Apresentação geral",
+      "content": [
+        "O livro de Gênesis ocupa uma posição fundamental na literatura bíblica, constituindo a abertura da Torá e estabelecendo os principais fundamentos narrativos e teológicos que serão desenvolvidos ao longo das Escrituras. Sua importância não reside apenas em apresentar relatos sobre a origem do universo, da humanidade e dos povos, mas também em estabelecer o horizonte teológico dentro do qual se desenvolve a história de Israel.",
+        "A narrativa começa com a criação dos céus e da terra e termina com a morte de José no Egito. Entre esses dois acontecimentos, o livro percorre uma ampla sequência narrativa que abrange a formação da humanidade, a entrada do pecado na experiência humana, a expansão da violência, o dilúvio, a dispersão das nações e o surgimento da família patriarcal de Israel.",
+        "A organização literária de Gênesis revela uma transição significativa: os primeiros onze capítulos apresentam acontecimentos relacionados à humanidade em sua dimensão universal; a partir de Gênesis 12, a narrativa concentra-se na família de Abraão e nas gerações que dela procedem.",
+        "Essa transição não representa o abandono da perspectiva universal. Pelo contrário, a história de Abraão é apresentada dentro de um horizonte que envolve a bênção de todas as famílias da terra (Gn 12:1–3).",
+        "Portanto, Gênesis articula duas dimensões inseparáveis: a universalidade da criação e da humanidade e a particularidade da eleição de uma família por meio da qual a narrativa bíblica desenvolverá suas promessas.",
+        "O livro deve ser compreendido como uma obra fundamental para o estudo da antropologia bíblica, da teologia da criação, da doutrina do pecado, da história das alianças e da compreensão da relação entre Deus e a humanidade."
+      ]
+    },
+    {
+      "id": "title",
+      "title": "2. Identificação e significado do título",
+      "content": [
+        "O título hebraico בְּרֵאשִׁית (Bərēʾšît) corresponde à primeira palavra do livro e pode ser traduzido convencionalmente como “no princípio” ou “no começo”.",
+        "A expressão está relacionada ao substantivo רֵאשִׁית (rēʾšît), pertencente ao campo semântico de começo, princípio ou parte inicial.",
+        "Na tradição judaica, os livros da Torá frequentemente recebem seus títulos a partir das palavras iniciais do texto. Por essa razão, o primeiro livro é identificado como Bereshit.",
+        "Na tradição grega da Septuaginta, recebeu o título Γένεσις (Génesis), termo relacionado à origem, geração, nascimento e formação.",
+        "A designação grega expressa adequadamente uma das dimensões fundamentais da obra: a apresentação das origens do mundo, da humanidade, das nações e da família ancestral de Israel.",
+        "É importante, entretanto, não reduzir o conteúdo do livro à ideia de uma explicação das origens. Gênesis também apresenta uma narrativa teológica sobre a relação entre Deus, a humanidade, a criação e a promessa."
+      ]
+    },
+    {
+      "id": "authorship_composition",
+      "title": "3. Autoria e questões de composição",
+      "content": [
+        "A tradição judaica e cristã associa historicamente a Torá a Moisés. Essa associação ocupa lugar importante na história da interpretação e na compreensão canônica dos cinco primeiros livros bíblicos.",
+        "Entretanto, a investigação histórico-literária de Gênesis exige distinguir a atribuição tradicional da Torá a Moisés das questões específicas relativas à autoria, à transmissão das tradições e à composição final do livro.",
+        "O texto apresenta características literárias que se tornaram objeto de investigação acadêmica, entre elas repetições de episódios e fórmulas narrativas, diferenças de vocabulário e estilo, genealogias e listas de descendência, mudanças de perspectiva narrativa e interesses teológicos e literários particulares.",
+        "Esses fenômenos foram utilizados por pesquisadores na elaboração de modelos explicativos para a formação do Pentateuco.",
+        "A hipótese documentária clássica, especialmente em suas formulações desenvolvidas no século XIX, propôs a existência de diferentes fontes literárias, tradicionalmente identificadas pelas siglas J, E, D e P.",
+        "Entretanto, a pesquisa contemporânea apresenta diferentes modelos de composição. Alguns pesquisadores continuam trabalhando com a identificação de fontes; outros enfatizam processos de complementação, redação, transmissão de tradições e formação progressiva da obra.",
+        "David M. Carr, em The Formation of Genesis 1–11 (2020), investiga os processos literários envolvidos na formação das narrativas primevas. Jan Christian Gertz também examina a crítica das fontes e da redação no estudo contemporâneo do Pentateuco.",
+        "Consequentemente, não é possível apresentar uma data única, documentalmente comprovada, para a composição integral de Gênesis, nem afirmar que existe consenso acadêmico sobre a identidade de todos os seus autores ou redatores.",
+        "A abordagem mais responsável consiste em reconhecer a tradição mosaica, apresentar os problemas histórico-literários e distinguir claramente as propostas acadêmicas das conclusões demonstráveis."
+      ]
+    },
+    {
+      "id": "dating_context",
+      "title": "4. Datação e contexto histórico",
+      "subsections": [
+        {
+          "title": "4.1. Datação",
+          "content": [
+            "A determinação da data de composição de Gênesis constitui uma das questões mais discutidas nos estudos do Pentateuco. É necessário distinguir a possível antiguidade das tradições preservadas no livro da época em que essas tradições foram organizadas em sua forma literária.",
+            "A pesquisa histórico-crítica considera diferentes períodos e processos envolvidos na formação do texto. Entre os elementos investigados encontram-se as tradições ancestrais, as genealogias, os materiais sacerdotais, as narrativas não sacerdotais e os processos de redação.",
+            "Não existe documentação externa que permita estabelecer com precisão o ano em que Gênesis adquiriu sua forma final."
+          ]
+        },
+        {
+          "title": "4.2. O ambiente do antigo Oriente Próximo",
+          "content": [
+            "Gênesis apresenta elementos culturais que devem ser estudados em relação às sociedades do antigo Oriente Próximo, especialmente Mesopotâmia, Egito e Levante.",
+            "A comparação com documentos extrabíblicos é relevante porque permite identificar concepções antigas sobre a organização do cosmos, a origem da humanidade, a relação entre divindades e seres humanos, a instituição da família, a genealogia e a ancestralidade, o dilúvio e a preservação da vida, e a organização das sociedades e dos povos.",
+            "Entre os documentos antigos de particular interesse encontram-se o Enuma Elish, a tradição de Atrahasis e a Epopeia de Gilgamesh.",
+            "Esses materiais apresentam paralelos com determinadas narrativas de Gênesis, especialmente nos relatos da criação e do dilúvio. Entretanto, a identificação de paralelos não demonstra, por si só, que o autor bíblico tenha copiado diretamente determinado documento.",
+            "John H. Walton, no capítulo “Genesis and the Conceptual World of the Ancient Near East”, publicado em The Cambridge Companion to Genesis (2022), examina as relações culturais e conceituais entre Gênesis e o mundo antigo, incluindo semelhanças e diferenças."
+          ]
+        },
+        {
+          "title": "4.3. Os relatos da criação e as tradições mesopotâmicas",
+          "content": [
+            "A comparação entre Gênesis 1 e os textos mesopotâmicos é uma das áreas mais importantes da pesquisa sobre a literatura do antigo Oriente Próximo.",
+            "O Enuma Elish apresenta uma narrativa cosmológica relacionada à organização do universo e à supremacia de Marduk.",
+            "O Atrahasis contém tradições relacionadas à criação da humanidade, ao crescimento populacional e ao dilúvio.",
+            "A Epopeia de Gilgamesh, especialmente em sua versão babilônica, preserva uma narrativa do dilúvio associada à personagem Utnapishtim.",
+            "Esses documentos permitem comparar diferentes concepções antigas sobre criação, humanidade, divindade e mortalidade.",
+            "Entretanto, Gênesis apresenta sua própria configuração literária e teológica. A narrativa bíblica não deve ser interpretada como mera reprodução das cosmologias mesopotâmicas.",
+            "Um estudo comparativo adequado precisa considerar tanto as correspondências quanto as diferenças entre os documentos."
+          ]
+        },
+        {
+          "title": "4.4. Os patriarcas e a investigação histórica",
+          "content": [
+            "Gênesis 12–50 apresenta personagens fundamentais para a memória ancestral de Israel: Abraão, Sara, Isaque, Rebeca, Jacó, Lia, Raquel e José.",
+            "A historicidade dessas figuras constitui um problema específico de investigação.",
+            "As narrativas fornecem informações sobre relações familiares, deslocamentos, atividades econômicas, conflitos, práticas sociais e relações entre grupos.",
+            "Entretanto, não dispomos de documentação contemporânea independente suficiente para reconstruir integralmente a biografia dos patriarcas.",
+            "Por essa razão, a investigação histórica deve distinguir: o conteúdo efetivamente apresentado pela narrativa bíblica; a plausibilidade das práticas e circunstâncias descritas em seu ambiente histórico; e a possibilidade de confirmação independente dos personagens e acontecimentos.",
+            "A arqueologia contribui para a compreensão das sociedades antigas, mas não permite afirmar que todos os acontecimentos narrados tenham sido individualmente comprovados."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "literary_structure",
+      "title": "5. Estrutura literária do livro",
+      "content": [
+        "Gênesis contém cinquenta capítulos e apresenta uma organização narrativa que pode ser compreendida mediante duas grandes unidades: a história primeva e as narrativas ancestrais.",
+        "Um dos elementos estruturais mais importantes do livro é a fórmula hebraica אֵלֶּה תוֹלְדוֹת (ʾēlleh tôledôt), convencionalmente traduzida como “estas são as gerações de” ou “esta é a história de”.",
+        "O substantivo תּוֹלְדוֹת (tôledôt) está relacionado à ideia de descendência, genealogia e desenvolvimento de uma linhagem.",
+        "A expressão funciona como um importante recurso de organização literária, embora sua função exata varie conforme o contexto em que aparece."
+      ],
+      "subsections": [
+        {
+          "title": "5.1. Divisão geral",
+          "items": [
+            {
+              "label": "Parte I — História primeva",
+              "reference": "Gênesis 1–11",
+              "description": "A humanidade, a criação e as origens das nações."
+            },
+            {
+              "label": "Parte II — História dos ancestrais",
+              "reference": "Gênesis 12–50",
+              "description": "A família de Abraão e a formação da linhagem de Israel."
+            }
+          ]
+        },
+        {
+          "title": "5.2. Organização detalhada",
+          "items": [
+            {
+              "unit": "Criação",
+              "reference": "Gênesis 1:1–2:3",
+              "description": "Origem e ordenação do cosmos"
+            },
+            {
+              "unit": "Adão e Eva",
+              "reference": "Gênesis 2:4–3:24",
+              "description": "Jardim, humanidade e transgressão"
+            },
+            {
+              "unit": "Caim e Abel",
+              "reference": "Gênesis 4:1–26",
+              "description": "Fraternidade, violência e descendência"
+            },
+            {
+              "unit": "Genealogia de Adão",
+              "reference": "Gênesis 5:1–32",
+              "description": "Descendência e mortalidade"
+            },
+            {
+              "unit": "Noé e o dilúvio",
+              "reference": "Gênesis 6:1–9:29",
+              "description": "Corrupção, juízo e preservação"
+            },
+            {
+              "unit": "Nações",
+              "reference": "Gênesis 10:1–32",
+              "description": "Descendência dos filhos de Noé"
+            },
+            {
+              "unit": "Babel",
+              "reference": "Gênesis 11:1–9",
+              "description": "Cidade, linguagem e dispersão"
+            },
+            {
+              "unit": "Sem e Terá",
+              "reference": "Gênesis 11:10–32",
+              "description": "Transição para a história patriarcal"
+            },
+            {
+              "unit": "Abraão",
+              "reference": "Gênesis 12:1–25:18",
+              "description": "Chamado, promessa e aliança"
+            },
+            {
+              "unit": "Isaque e Jacó",
+              "reference": "Gênesis 25:19–36:43",
+              "description": "Família, bênção e continuidade da promessa"
+            },
+            {
+              "unit": "José",
+              "reference": "Gênesis 37–50",
+              "description": "Conflito familiar e preservação no Egito"
+            }
+          ]
+        },
+        {
+          "title": "5.3. A importância da fórmula Toledot",
+          "content": [
+            "A expressão תּוֹלְדוֹת aparece em diferentes momentos do livro e constitui um dos principais elementos organizadores da narrativa.",
+            "As ocorrências mais relevantes incluem Gênesis 2:4; 5:1; 6:9; 10:1; 11:10; 11:27; 25:12; 25:19; 36:1 e 37:2.",
+            "A fórmula não deve ser tratada simplesmente como um título equivalente ao nome da personagem mencionada. Em diversas ocorrências, ela introduz o desenvolvimento narrativo ou genealógico relacionado à pessoa ou ao grupo identificado.",
+            "A sua distribuição permite observar como o livro conecta a história universal às genealogias e às narrativas familiares."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "genre",
+      "title": "6. Gênero literário e características narrativas",
+      "content": [
+        "Gênesis não pertence a um único gênero literário em sentido estrito. A obra reúne diferentes formas de composição, entre as quais narrativas de origem, genealogias, narrativas ancestrais, narrativas etiológicas e narrativas de promessa e aliança.",
+        "As narrativas de origem apresentam o surgimento de realidades fundamentais da experiência humana, como criação, família, trabalho, violência e diversidade linguística.",
+        "As genealogias estabelecem relações familiares e conexões entre diferentes gerações.",
+        "As narrativas ancestrais apresentam histórias relacionadas aos personagens que a tradição bíblica apresenta como antepassados de Israel.",
+        "As narrativas etiológicas procuram explicar a origem ou a razão de determinadas práticas, condições, lugares ou costumes.",
+        "As narrativas de promessa e aliança desenvolvem as relações entre Deus e os ancestrais.",
+        "A narrativa de José, por exemplo, apresenta características literárias distintas das genealogias de Gênesis 5 ou das narrativas da criação. A análise literária deve considerar a particularidade de cada unidade, sem impor um único modelo interpretativo a todos os capítulos."
+      ]
+    },
+    {
+      "id": "geography",
+      "title": "7. Contexto geográfico",
+      "content": [
+        "O cenário geográfico de Gênesis abrange diferentes regiões do antigo Oriente Próximo. Entre os espaços mencionados estão Mesopotâmia, Ur dos caldeus, Harã, Canaã, Egito, região do Neguebe, vale do Jordão e territórios associados a Edom.",
+        "A geografia desempenha uma função importante na progressão narrativa. Os deslocamentos dos personagens estão frequentemente associados a acontecimentos fundamentais da história.",
+        "O chamado de Abraão, por exemplo, envolve deslocamento geográfico e ruptura com sua terra e parentela (Gn 12:1–5).",
+        "Posteriormente, as narrativas de Isaque e Jacó apresentam diferentes relações com Canaã, enquanto a história de José conduz a narrativa para o Egito.",
+        "O movimento final do livro estabelece a localização da família de Jacó no Egito, preparando a transição narrativa para o livro de Êxodo.",
+        "É importante observar que os topônimos bíblicos nem sempre podem ser identificados com absoluta segurança. A identificação geográfica deve considerar os dados textuais, arqueológicos e históricos disponíveis."
+      ]
+    },
+    {
+      "id": "theological_themes",
+      "title": "8. Temas teológicos fundamentais",
+      "intro": "A teologia de Gênesis não se encontra organizada em forma de tratado sistemático. Ela emerge da progressão das narrativas, dos discursos divinos, das genealogias, das alianças e das experiências dos personagens.",
+      "subsections": [
+        {
+          "title": "8.1. Deus como Criador",
+          "references": [
+            "Gênesis 1:1–2:3",
+            "Gênesis 2:4–25"
+          ],
+          "content": [
+            "Gênesis apresenta Deus como aquele que cria e ordena a realidade.",
+            "A criação não é apresentada como resultado de uma disputa entre divindades rivais, como ocorre em determinadas tradições cosmológicas antigas.",
+            "O texto enfatiza a soberania divina e a organização do mundo mediante a palavra e a ação criadora."
+          ]
+        },
+        {
+          "title": "8.2. A dignidade e a vocação humana",
+          "references": [
+            "Gênesis 1:26–27"
+          ],
+          "content": [
+            "A humanidade ocupa posição particular na criação.",
+            "A expressão צֶלֶם אֱלֹהִים (ṣelem ʾĕlōhîm), “imagem de Deus”, constitui o fundamento textual de uma importante reflexão antropológica.",
+            "O ser humano recebe responsabilidade sobre a criação e é apresentado como criatura dotada de dignidade e vocação."
+          ]
+        },
+        {
+          "title": "8.3. Pecado e responsabilidade moral",
+          "references": [
+            "Gênesis 3",
+            "Gênesis 4"
+          ],
+          "content": [
+            "Gênesis 3 apresenta a transgressão humana e suas consequências.",
+            "A narrativa aborda a desobediência, a ruptura relacional, a vergonha, o medo, a responsabilização e a expulsão do jardim.",
+            "Gênesis 4 amplia o tema mediante a narrativa de Caim e Abel, apresentando a violência como uma realidade que ultrapassa a transgressão inicial."
+          ]
+        },
+        {
+          "title": "8.4. Juízo e preservação",
+          "references": [
+            "Gênesis 6–9"
+          ],
+          "content": [
+            "O dilúvio apresenta o juízo divino sobre a corrupção humana e, simultaneamente, a preservação de Noé, sua família e os animais.",
+            "A aliança estabelecida com Noé em Gênesis 9 apresenta a continuidade da relação divina com a humanidade e a criação."
+          ]
+        },
+        {
+          "title": "8.5. Eleição e promessa",
+          "references": [
+            "Gênesis 12:1–3"
+          ],
+          "content": [
+            "Gênesis 12 marca uma mudança fundamental na narrativa.",
+            "Deus chama Abraão e lhe apresenta promessas relacionadas à terra, descendência e bênção.",
+            "O chamado possui dimensão particular, porque envolve uma família específica, mas também dimensão universal, porque a bênção está relacionada às famílias da terra."
+          ]
+        },
+        {
+          "title": "8.6. Aliança",
+          "references": [
+            "Gênesis 15",
+            "Gênesis 17"
+          ],
+          "content": [
+            "A temática da aliança possui importância central nas narrativas patriarcais.",
+            "Gênesis 15 e 17 apresentam duas passagens fundamentais para o estudo da relação entre Deus e Abraão.",
+            "Em Gênesis 15, a promessa de descendência e a questão da terra estão relacionadas a um ritual de aliança.",
+            "Em Gênesis 17, a aliança é desenvolvida mediante a promessa de descendência, a mudança dos nomes de Abrão e Sarai e a instituição da circuncisão como sinal."
+          ]
+        },
+        {
+          "title": "8.7. Providência divina",
+          "references": [
+            "Gênesis 50:20"
+          ],
+          "content": [
+            "A narrativa de José desenvolve de maneira particularmente expressiva o tema da providência.",
+            "Gênesis 50:20 apresenta uma reflexão sobre a relação entre as intenções humanas e a ação divina: “Vós intentastes o mal contra mim; porém Deus o tornou em bem”.",
+            "O texto não elimina a responsabilidade moral dos personagens. Em vez disso, apresenta a capacidade divina de conduzir a história mesmo em meio a ações humanas injustas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "canonical_relationships",
+      "title": "9. Relação de Gênesis com o restante das Escrituras",
+      "content": [
+        "Gênesis fornece categorias teológicas e narrativas que serão retomadas ao longo do cânon bíblico. Sua importância pode ser observada em diferentes conjuntos de textos.",
+        "A relação entre Gênesis e o Novo Testamento exige atenção à maneira como os autores neotestamentários interpretam as tradições da Torá.",
+        "Não basta identificar palavras semelhantes: é necessário investigar citações, alusões, releituras tipológicas e desenvolvimento de temas teológicos.",
+        "Um exemplo particularmente importante encontra-se em Romanos 5:12–21, onde Paulo estabelece um contraste entre Adão e Cristo. Essa relação demonstra a relevância da narrativa de Gênesis para a antropologia e a soteriologia paulinas."
+      ],
+      "cross_references": [
+        {
+          "theme": "Criação",
+          "genesis": [
+            "Gênesis 1–2"
+          ],
+          "related": [
+            "Salmos 8",
+            "Salmos 19",
+            "Salmos 104",
+            "João 1:1–3"
+          ]
+        },
+        {
+          "theme": "Imagem de Deus",
+          "genesis": [
+            "Gênesis 1:26–27"
+          ],
+          "related": [
+            "1 Coríntios 11:7",
+            "Colossenses 3:10"
+          ]
+        },
+        {
+          "theme": "Adão e a humanidade",
+          "genesis": [
+            "Gênesis 2–3"
+          ],
+          "related": [
+            "Romanos 5:12–21",
+            "1 Coríntios 15:21–22"
+          ]
+        },
+        {
+          "theme": "Abraão e a promessa",
+          "genesis": [
+            "Gênesis 12",
+            "Gênesis 15",
+            "Gênesis 17"
+          ],
+          "related": [
+            "Gálatas 3",
+            "Romanos 4"
+          ]
+        },
+        {
+          "theme": "Aliança abraâmica",
+          "genesis": [
+            "Gênesis 15",
+            "Gênesis 17"
+          ],
+          "related": [
+            "Êxodo 2:24",
+            "Êxodo 6:2–8"
+          ]
+        },
+        {
+          "theme": "Melquisedeque",
+          "genesis": [
+            "Gênesis 14"
+          ],
+          "related": [
+            "Salmo 110",
+            "Hebreus 7"
+          ]
+        },
+        {
+          "theme": "Sacrifício de Isaque",
+          "genesis": [
+            "Gênesis 22"
+          ],
+          "related": [
+            "Hebreus 11:17–19"
+          ]
+        },
+        {
+          "theme": "José e a providência",
+          "genesis": [
+            "Gênesis 37–50"
+          ],
+          "related": [
+            "Atos 7:9–16"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "academic_questions",
+      "title": "10. Principais questões acadêmicas",
+      "questions": [
+        {
+          "question": "A sintaxe de בְּרֵאשִׁית",
+          "reference": "Gênesis 1:1",
+          "field": "Filologia e sintaxe hebraica"
+        },
+        {
+          "question": "A condição da terra em Gênesis 1:2",
+          "reference": "Gênesis 1:2",
+          "field": "Léxico, sintaxe e cosmologia antiga"
+        },
+        {
+          "question": "O significado de רָקִיעַ (rāqîaʿ)",
+          "reference": "Gênesis 1:6",
+          "field": "Filologia e cosmologia antiga"
+        },
+        {
+          "question": "A imagem e semelhança divina",
+          "reference": "Gênesis 1:26–27",
+          "field": "Antropologia bíblica"
+        },
+        {
+          "question": "A relação literária entre os capítulos 1 e 2",
+          "reference": "Gênesis 1–2",
+          "field": "Crítica literária"
+        },
+        {
+          "question": "O significado de עֵזֶר כְּנֶגְדּוֹ (ʿēzer keneḡdô)",
+          "reference": "Gênesis 2:18",
+          "field": "Filologia e antropologia"
+        },
+        {
+          "question": "A identidade da serpente",
+          "reference": "Gênesis 3",
+          "field": "História das tradições e interpretação"
+        },
+        {
+          "question": "A natureza da transgressão humana",
+          "reference": "Gênesis 3",
+          "field": "Teologia bíblica"
+        },
+        {
+          "question": "A identidade dos filhos de Deus",
+          "reference": "Gênesis 6:1–4",
+          "field": "História da interpretação"
+        },
+        {
+          "question": "O significado de נְפִילִים (nəfîlîm)",
+          "reference": "Gênesis 6:4",
+          "field": "Filologia e literatura antiga"
+        },
+        {
+          "question": "A composição da narrativa do dilúvio",
+          "reference": "Gênesis 6–9",
+          "field": "Crítica literária e história das tradições"
+        },
+        {
+          "question": "A historicidade das narrativas patriarcais",
+          "reference": "Gênesis 12–50",
+          "field": "História e arqueologia"
+        },
+        {
+          "question": "A natureza da aliança abraâmica",
+          "reference": "Gênesis 15 e 17",
+          "field": "Teologia da aliança"
+        },
+        {
+          "question": "A identidade de Melquisedeque",
+          "reference": "Gênesis 14",
+          "field": "História e teologia"
+        },
+        {
+          "question": "A interpretação do sacrifício de Isaque",
+          "reference": "Gênesis 22",
+          "field": "Exegese e teologia"
+        },
+        {
+          "question": "O significado da luta de Jacó",
+          "reference": "Gênesis 32",
+          "field": "Filologia e narratologia"
+        },
+        {
+          "question": "A relação entre providência e responsabilidade humana",
+          "reference": "Gênesis 50:20",
+          "field": "Teologia narrativa"
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "title": "11. Considerações finais",
+      "content": [
+        "Gênesis constitui a base narrativa e teológica da Torá. Sua contribuição ultrapassa a apresentação de acontecimentos relacionados às origens, pois estabelece os fundamentos para a compreensão da criação, da condição humana, do pecado, do juízo, da aliança e da promessa.",
+        "A passagem da história primeva para as narrativas patriarcais revela uma construção literária na qual a história universal da humanidade conduz à apresentação da família ancestral de Israel.",
+        "O livro termina com a família de Jacó estabelecida no Egito e com a expectativa de continuidade das promessas divinas. Dessa maneira, Gênesis não apresenta um encerramento completamente autônomo: sua conclusão prepara a continuidade narrativa encontrada em Êxodo.",
+        "Seu estudo exige uma abordagem que integre análise linguística, crítica textual, investigação histórico-literária e reflexão teológica.",
+        "A interpretação responsável de Gênesis deve respeitar a complexidade de seu texto, distinguir os níveis de evidência e reconhecer as questões para as quais a pesquisa ainda não oferece respostas conclusivas."
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "authors": [
+        "Arnold, Bill T."
+      ],
+      "title": "Genesis",
+      "series": "New Cambridge Bible Commentary",
+      "publisher": "Cambridge University Press",
+      "year": 2009,
+      "category": "Comentário bíblico"
+    },
+    {
+      "authors": [
+        "Arnold, Bill T. (ed.)"
+      ],
+      "title": "The Cambridge Companion to Genesis",
+      "publisher": "Cambridge University Press",
+      "year": 2022,
+      "category": "Coletânea acadêmica"
+    },
+    {
+      "authors": [
+        "Carr, David M."
+      ],
+      "title": "The Formation of Genesis 1–11: Biblical and Other Precursors",
+      "publisher": "Oxford University Press",
+      "year": 2020,
+      "category": "Composição literária"
+    },
+    {
+      "authors": [
+        "Walton, John H."
+      ],
+      "chapter_title": "Genesis and the Conceptual World of the Ancient Near East",
+      "book_title": "The Cambridge Companion to Genesis",
+      "editor": "Bill T. Arnold",
+      "publisher": "Cambridge University Press",
+      "year": 2022,
+      "category": "Antigo Oriente Próximo",
+      "note": "A paginação deve ser conferida na edição utilizada antes de ser exibida como referência de página."
+    },
+    {
+      "authors": [
+        "Brodie, Thomas L."
+      ],
+      "title": "Genesis as Dialogue: A Literary, Historical, and Theological Commentary",
+      "publisher": "Oxford University Press",
+      "year": 2001,
+      "category": "Comentário literário e teológico"
+    },
+    {
+      "authors": [
+        "Wenham, Gordon J."
+      ],
+      "title": "Genesis 1–15",
+      "series": "Word Biblical Commentary",
+      "volume": 1,
+      "publisher": "Word Books",
+      "place": "Waco",
+      "year": 1987,
+      "category": "Comentário exegético"
+    },
+    {
+      "authors": [
+        "Sarna, Nahum M."
+      ],
+      "title": "Genesis: The JPS Torah Commentary",
+      "publisher": "Jewish Publication Society",
+      "place": "Philadelphia",
+      "year": 1989,
+      "category": "Comentário judaico"
+    },
+    {
+      "authors": [
+        "Elliger, Karl",
+        "Rudolph, Wilhelm (eds.)"
+      ],
+      "title": "Biblia Hebraica Stuttgartensia",
+      "publisher": "Deutsche Bibelgesellschaft",
+      "category": "Edição crítica do texto hebraico",
+      "note": "O ano e a edição devem ser especificados conforme o exemplar utilizado."
+    },
+    {
+      "authors": [
+        "Koehler, Ludwig",
+        "Baumgartner, Walter",
+        "Stamm, Johann Jakob"
+      ],
+      "title": "The Hebrew and Aramaic Lexicon of the Old Testament",
+      "abbreviation": "HALOT",
+      "category": "Léxico hebraico e aramaico"
+    },
+    {
+      "authors": [
+        "Tov, Emanuel"
+      ],
+      "title": "Textual Criticism of the Hebrew Bible",
+      "edition": "3rd edition",
+      "publisher": "Fortress Press",
+      "place": "Minneapolis",
+      "year": 2012,
+      "category": "Crítica textual"
+    }
+  ],
+  "methodological_notes": [
+    "Distinguir fatos documentados, hipóteses acadêmicas e interpretações teológicas.",
+    "Não apresentar hipóteses de composição ou datação como consenso universal.",
+    "Não afirmar comprovação arqueológica de personagens ou acontecimentos sem evidência independente específica.",
+    "Paralelos entre Gênesis e textos do antigo Oriente Próximo não demonstram automaticamente dependência literária direta.",
+    "Conferir os dados bibliográficos e a paginação na edição efetivamente consultada antes de publicar citações com páginas.",
+    "As referências bibliográficas desta introdução são indicações de leitura; não atribuir a elas citações literais ou páginas não verificadas."
+  ]
+}
