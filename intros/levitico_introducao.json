@@ -1,0 +1,266 @@
+{
+  "id": "ot_leviticus_introduction",
+  "schema_version": "1.0",
+  "content_type": "book_introduction",
+  "book": {
+    "name_pt": "Levítico",
+    "name_hebrew": "וַיִּקְרָא",
+    "name_hebrew_transliteration": "Wayyiqrāʾ",
+    "name_greek": "Λευιτικόν",
+    "name_greek_transliteration": "Leuitikón",
+    "testament": "old",
+    "canonical_section": "Torá / Pentateuco",
+    "chapter_count": 27,
+    "primary_language": "hebrew"
+  },
+  "editorial_metadata": {
+    "language": "pt-BR",
+    "academic_level": "avançado",
+    "textual_basis": "Texto Hebraico Massorético, com consideração de testemunhos textuais antigos quando pertinentes",
+    "areas": [
+      "introdução bíblica",
+      "filologia hebraica",
+      "crítica textual",
+      "crítica literária",
+      "história do antigo Oriente Próximo",
+      "teologia bíblica"
+    ],
+    "review_status": "conteúdo introdutório; requer revisão bibliográfica e editorial antes de publicação definitiva"
+  },
+  "sections": [
+    {
+      "id": "title",
+      "title": "I. Identidade e título",
+      "content": [
+        "Dado textual: o livro abre com וַיִּקְרָא אֶל־מֹשֶׁה (wayyiqrāʾ ʾel-mōšeh), “e chamou a Moisés” (Lv 1:1), e dessa primeira forma verbal deriva o título hebraico. O wayyiqtol pressupõe narrativa em curso: a conjunção liga a fala divina ao final de Êxodo, onde Moisés não podia entrar na Tenda do Encontro porque a glória a enchera (Êx 40:34–35). O Deus que agora chama “da Tenda do Encontro” (מֵאֹהֶל מוֹעֵד, mēʾōhel môʿēd) passa a regular o acesso ao lugar do qual o próprio mediador estivera impedido de se aproximar. Muitos manuscritos massoréticos grafam o ʾālep final de wayyiqrāʾ em tamanho reduzido, particularidade escribal que a exegese rabínica explorou homileticamente, mas que não altera o sentido.",
+        "Ao lado de Wayyiqrāʾ, a tradição judaica conhece a designação תּוֹרַת כֹּהֲנִים (tôrat kōhănîm), “instrução dos sacerdotes”, presente na literatura rabínica [VERIFICAR as passagens da Mishná] e aplicada também ao midrash haláquico Sifra. A Septuaginta intitula o livro Λευιτικόν (Leuitikón), adjetivo que subentende βιβλίον, “livro levítico”; a Vulgata o translitera e traduz como Liber Leviticus, e Jerônimo registra no Prologus Galeatus a forma hebraica Vaiecra. A Peshitta adota designação ligada aos sacerdotes [VERIFICAR a forma exata nos manuscritos siríacos].",
+        "Inferência: o título grego descreve o conteúdo pela instituição sacerdotal da tribo de Levi, mas pode induzir a erro. Os levitas como classe distinta dos sacerdotes quase não aparecem (a menção expressa concentra-se em Lv 25:32–34), e grande parte do livro dirige-se a “filhos de Israel” (Lv 1:2; 11:2; 18:2; 19:2). Tôrat kōhănîm capta melhor a função pedagógica do sacerdócio (Lv 10:10–11), mas tampouco esgota uma obra que instrui o povo inteiro na santidade."
+      ]
+    },
+    {
+      "id": "canonicity",
+      "title": "II. Canonicidade e posição no cânon",
+      "content": [
+        "Dado documental: nas Bíblias hebraicas, na Septuaginta impressa, na Vulgata e nos cânones protestantes, Levítico é o terceiro livro do Pentateuco e, portanto, o central. Cabe uma precisão terminológica: a expressão Textus Receptus designa a tradição impressa do Novo Testamento grego; para a Bíblia da liturgia judaica, o termo apropriado é Texto Massorético. Na leitura sinagogal, o livro distribui-se por dez porções semanais, de Wayyiqrāʾ a Beḥuqqōtay, no ciclo anual. A ordem comum não é absolutamente uniforme no testemunho antigo: a lista de Melitão de Sardes (século II), preservada por Eusébio (História Eclesiástica 4.26), coloca Números antes de Levítico, anomalia que aparece também em outras poucas listas e não implica dúvida sobre a autoridade do livro.",
+        "A recepção canônica de Levítico não registra controvérsia comparável à que envolveu Ester, Eclesiastes ou Cântico dos Cânticos. Josefo conta cinco livros de Moisés entre os escritos sagrados (Contra Apião 1.8), sem enumerá-los pelo título. Orígenes, também citado por Eusébio (História Eclesiástica 6.25), inclui o livro em sua lista dos vinte e dois, sob o nome hebraico transliterado Οὐικρά (Ouikra). Atanásio, na Carta Festal 39 (367), o enumera entre os canônicos, o mesmo fazendo as listas ocidentais e orientais posteriores.",
+        "Inferência canônica: a posição central é funcional. Êxodo termina com a habitação construída e inacessível; Números se abre com Deus falando a Moisés já “na Tenda do Encontro” (Nm 1:1, בְּאֹהֶל מוֹעֵד, bəʾōhel môʿēd), e não mais “desde” ela. A mudança de preposição, observada por vários intérpretes (entre eles Morales), sugere que o sistema exposto em Levítico tornou possível o ingresso. Julgamento confessante: o livro é Escritura inspirada, reconhecida e não constituída pela comunidade, cuja autoridade o próprio Senhor Jesus pressupõe ao citar Lv 19:18 como segundo grande mandamento (Mt 22:39) e ao remeter o leproso purificado ao que Moisés ordenou (Mc 1:44; cf. Lv 14)."
+      ]
+    },
+    {
+      "id": "authorship",
+      "title": "III. Autoria",
+      "content": [
+        "Dado textual: Levítico apresenta-se majoritariamente como discurso divino mediado. A fórmula “o Senhor falou a Moisés, dizendo” (וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה לֵּאמֹר, waydabbēr YHWH ʾel-mōšeh lēʾmōr) e suas variantes pontuam o livro dezenas de vezes; em alguns casos Arão é coendereçado (11:1; 13:1; 14:33; 15:1) e em um é destinatário único (10:8). Os colofões de 7:37–38, 26:46 e 27:34 situam as instruções no Sinai e as atribuem à mediação de Moisés. É preciso, porém, registrar com exatidão que o livro afirma que Moisés recebeu e transmitiu essas palavras, não que tenha redigido a obra em sua forma atual; a narrativa o trata sempre em terceira pessoa.",
+        "Evidência externa: o Antigo Testamento posterior refere-se à “lei de Moisés” incluindo matéria levítica (por exemplo, 2Cr 23:18; 30:16; Ed 3:2). No Novo Testamento, Paulo introduz Lv 18:5 como algo que Moisés escreve (Rm 10:5), e Jesus associa a Moisés a oferta pela purificação (Mt 8:4; Mc 1:44) e a circuncisão no oitavo dia (Jo 7:22–23; cf. Lv 12:3), embora recorde que esta remonta aos patriarcas. A tradição rabínica (Baba Bathra 14b–15a) e os Pais, como Orígenes nas Homilias sobre Levítico, pressupõem a autoria mosaica.",
+        "Hipótese crítica majoritária: desde Graf e Wellhausen, Levítico é atribuído quase integralmente ao material sacerdotal (P), datado no período exílico ou pós-exílico; dentro dele distingue-se o Código de Santidade (H, caps. 17–26), designação consagrada por Klostermann no século XIX. A discussão recente é mais diversa: Israel Knohl e Jacob Milgrom consideram H posterior a P e responsável por sua redação, mantendo grande parte de ambos no período pré-exílico; Christophe Nihan propõe composição por etapas, concluída na época persa; Yehezkel Kaufmann já defendera a anterioridade de P em relação a Deuteronômio. A pseudonímia, nesse quadro, é entendida como atribuição convencional de autoridade ao legislador fundador.",
+        "Resposta ponto a ponto. Primeiro, à diferença de estilo entre P e H (como a fórmula “eu sou o Senhor” e a exortação à santidade): a variação é real, mas acompanha mudança de assunto e de auditório, pois rituais técnicos e parênese comunitária pedem registros diferentes. Segundo, ao argumento de que um culto tão elaborado supõe desenvolvimento tardio: os arquivos de Ugarite, Emar, Hatti e da Mesopotâmia mostram rituais minuciosos já no segundo milênio; isso remove uma objeção de princípio, sem provar a data do texto. Terceiro, ao silêncio ou à prática divergente nos livros históricos: a descrição de desobediência não demonstra inexistência da norma, embora o argumento do silêncio deva ser tratado com cautela nos dois sentidos. Quarto, à centralização e às diferenças em relação a Deuteronômio: podem refletir situações distintas (acampamento no deserto e vida na terra), explicação que é harmonizadora e precisa ser testada caso a caso.",
+        "Julgamento confessante: adota-se a autoria mosaica substancial, isto é, Moisés como receptor, mediador e responsável primário pelo conteúdo, admitindo registro por auxiliares, arranjo editorial e atualizações inspiradas pontuais. Os argumentos são a consistência da autoapresentação do livro, a adequação do cenário (acampamento, Tenda portátil, “fora do arraial”, projeção para a entrada na terra em 14:34; 19:23; 23:10; 25:2), a recepção intrabíblica e o testemunho dominical. O argumento é cumulativo e teológico-histórico, não uma demonstração filológica; o leitor crítico que não partilhe a premissa da revelação pesará os mesmos dados de outro modo."
+      ]
+    },
+    {
+      "id": "date_circumstances",
+      "title": "IV. Data e circunstâncias de composição",
+      "content": [
+        "Dado textual: a moldura narrativa é estreita. O tabernáculo é erigido no primeiro dia do primeiro mês do segundo ano (Êx 40:17), e Números começa no primeiro dia do segundo mês (Nm 1:1). Levítico situa-se, portanto, nesse intervalo de um mês no Sinai, ainda que Nm 7–9 retroceda a acontecimentos anteriores e recomende prudência quanto à sequência estrita. Entre evangélicos, a cronologia antiga, baseada em 1Rs 6:1, data o êxodo em torno de 1446 a.C. (Archer, Waltke com ênfases próprias); a cronologia recente o situa no século XIII a.C. (Kitchen, Hoffmeier). A escolha afeta o ambiente comparativo, não a lógica teológica do livro.",
+        "Termini verificáveis: como limite inferior externo, os manuscritos do deserto da Judeia atestam Levítico em cópias dos séculos III/II a.C. em diante, e a Septuaginta pressupõe o Pentateuco traduzido no século III a.C. Internamente à Bíblia, os contatos densos de Ezequiel com Lv 17–26 (por exemplo, Ez 4; 18; 22:26; 34) indicam relação literária ou tradição comum no século VI a.C.; a direção da dependência é disputada. Avi Hurvitz argumentou, com base linguística, que o vocabulário sacerdotal é anterior ao de Ezequiel; a tese é influente, mas contestada. Os amuletos de Ketef Hinom, frequentemente invocados nesse debate, contêm formulação próxima da bênção de Nm 6:24–26 e nada provam diretamente sobre Levítico.",
+        "O material comparativo estabelece plausibilidade, não data. O ritual de instalação sacerdotal de Emar, com duração de vários dias, foi comparado a Lv 8 (Fleming; Klingbeil); ritos hititas de remoção de impureza por um portador animal ou humano foram comparados a Lv 16 (David P. Wright); tarifas sacrificiais púnicas e textos ugaríticos partilham parte do vocabulário cultual. Nenhum desses documentos menciona Levítico, e os dados epigráficos são insuficientes para fixar o ano ou o século de sua redação final.",
+        "Julgamento confessante: situa-se o conteúdo fundamental no período mosaico, preferencialmente segundo a cronologia do século XV, reconhecendo que evangélicos comprometidos com a autoridade bíblica divergem quanto à data do êxodo e quanto à extensão da atividade editorial posterior. Essa divergência não deve ser convertida em critério de ortodoxia."
+      ]
+    },
+    {
+      "id": "recipients_occasion",
+      "title": "V. Destinatários e ocasião",
+      "content": [
+        "Dado textual: os destinatários imanentes são Israel como assembleia (עֵדָה, ʿēdâ; 19:2), e, dentro dele, Arão e seus filhos (6:9; 21:1). O perfil é o de um povo recém-resgatado (11:45; 25:38, 42, 55), agrícola em perspectiva (19:9–10; 23; 25), organizado por clãs e propriedades familiares, que convive com o estrangeiro residente (גֵּר, gēr) e o inclui em deveres e proteções (17:8–15; 19:33–34; 24:22). A legislação prevê desigualdade econômica: admite ofertas substitutivas para o pobre (5:7–13; 12:8; 14:21–32), protege o diarista (19:13) e regula o endividamento (25:25–55).",
+        "A ocasião deduz-se de dois dados explícitos. O primeiro é a presença divina no meio de um povo impuro: a habitação pode ser contaminada, e isso acarreta morte (15:31; 16:16). O segundo é a catástrofe de Nadabe e Abiú, que oferecem “fogo estranho” (אֵשׁ זָרָה, ʾēš zārâ) não ordenado (10:1–3), episódio ao qual o cap. 16 se refere expressamente (16:1). Há ainda a fronteira cultural: Israel não deve reproduzir as práticas do Egito, de onde saiu, nem as de Canaã, para onde vai (18:3).",
+        "Inferência histórico-crítica: leitores que situam a redação no exílio ou no período persa entendem o livro como programa de uma comunidade sacerdotal que reconstrói identidade em torno do templo, da pureza e do sábado, lendo Lv 26:40–45 como palavra aos deportados. A inferência explica a relevância do texto naquele período, mas relevância posterior não equivale a origem. Julgamento confessante: a ocasião primária é a constituição cultual e moral da nação da aliança ao pé do Sinai; as advertências de exílio são profecia preditiva, não retrospecto."
+      ]
+    },
+    {
+      "id": "genre_poetics",
+      "title": "VI. Gênero literário e poética",
+      "content": [
+        "Dado textual: Levítico é instrução (תּוֹרָה, tôrâ) emoldurada por narrativa. Predominam a prescrição ritual, a lei casuística, frequentemente introduzida por כִּי (kî, “quando”) para o caso principal e por אִם (ʾim, “se”) para subcasos, como em 1:2–3, e a lei apodítica (19; 18). Há narrativas breves e decisivas (8–10; 24:10–23), um calendário festivo (23), legislação socioeconômica (25) e um discurso de bênçãos e maldições (26). Colofões (7:37–38; 11:46–47; 13:59; 14:54–57; 15:32–33) funcionam como índices para uso didático e sacerdotal.",
+        "A poética é de repetição ordenada. O refrão “segundo o Senhor ordenou a Moisés” estrutura os caps. 8–9 e torna mais abrupto o contraste de 10:1, onde os filhos de Arão fazem o que ele “não ordenara”. A sequência sétupla organiza o tempo (sábado, festas do sétimo mês, ano sabático, jubileu) e o discurso de maldições (26:18, 21, 24, 28). O paralelismo e o quiasmo aparecem em escala pequena (24:17–21) e, segundo alguns, na arquitetura total do livro (Douglas; Milgrom), proposta sugestiva cuja extensão é discutível.",
+        "Paralelos e distância: as fórmulas casuísticas e o talião (24:19–20) têm correspondentes no Código de Hamurábi (§§ 196–200), mas ali a pena varia conforme a condição social, ao passo que Lv 24:22 exige um só direito para natural e estrangeiro. A série de bênçãos e maldições lembra tratados hititas e neoassírios, nos quais os deuses figuram como testemunhas do pacto entre soberano e vassalo; em Levítico o próprio Senhor é a parte soberana, e o discurso termina em memória misericordiosa da aliança (26:42–45). O jubileu é comparado aos decretos mesopotâmicos de mīšarum e andurārum, como o de Ammisaduqa: estes eram atos régios ocasionais, enquanto Lv 25 prevê periodicidade fundada na propriedade divina da terra (25:23).",
+        "Inferência: o autor emprega formas inteligíveis ao seu ambiente e as subordina a outra teologia. O culto não alimenta a divindade, ainda que sobreviva a linguagem tradicional do “pão do seu Deus” (21:6) e do “aroma agradável” (רֵיחַ נִיחוֹחַ, rêaḥ nîḥôaḥ; 1:9). Semelhança formal não demonstra empréstimo direto, e as diferenças devem ser descritas sem caricaturar as religiões vizinhas, que também conheciam preocupações éticas."
+      ]
+    },
+    {
+      "id": "structure",
+      "title": "VII. Estrutura do livro",
+      "content": [
+        "O esboço abaixo segue as divisões marcadas pelo próprio texto (colofões, mudanças de destinatário e episódios narrativos). Ele reconhece um movimento do altar para o sacerdócio, do santuário para a vida cotidiana, com o Dia da Expiação como dobradiça entre a remoção da impureza e o chamado à santidade.",
+        "Há alternativas relevantes. Wenham organiza o material em leis de sacrifício (1–7), instituição do sacerdócio (8–10), impureza (11–16) e santidade prática (17–27). Hartley, em linha semelhante, dá maior autonomia ao cap. 27. Milgrom lê 1–16 como bloco sacerdotal, 17–27 como bloco de santidade, e discute uma composição anelar. Mary Douglas propõe que a disposição literária reproduz as zonas do santuário, com as narrativas funcionando como telas divisórias. Morales, atento ao Pentateuco, coloca Lv 16 no centro literário e teológico. A linha divisória em 16/17 é clara quanto ao tom, porém menos nítida quanto ao conteúdo, pois o cap. 17 continua a tratar de sangue e sacrifício."
+      ],
+      "subsections": [
+        {
+          "title": "7.1. Esboço hierárquico",
+          "items": [
+            { "unit": "A. O sistema das ofertas", "reference": "Levítico 1:1–7:38", "description": "1–3: holocausto, cereais e paz; 4:1–6:7: purificação e reparação; 6:8–7:36: normas para os sacerdotes; 7:37–38: colofão." },
+            { "unit": "B. A inauguração do sacerdócio", "reference": "Levítico 8:1–10:20", "description": "8: consagração; 9: primeiros sacrifícios e manifestação da glória; 10: Nadabe, Abiú e regulamentos subsequentes." },
+            { "unit": "C. Puro e impuro", "reference": "Levítico 11:1–15:33", "description": "11: animais; 12: parto; 13–14: afecções de pele, vestes e casas; 15: fluxos corporais." },
+            { "unit": "D. O Dia da Expiação", "reference": "Levítico 16:1–34", "description": "Purificação do santuário e do povo; o bode expiatório; instituição anual." },
+            { "unit": "E. A santidade da comunidade", "reference": "Levítico 17:1–20:27", "description": "17: sangue; 18: uniões proibidas; 19: santidade relacional; 20: sanções." },
+            { "unit": "F. Santidade sacerdotal e tempos sagrados", "reference": "Levítico 21:1–24:23", "description": "21–22: sacerdotes e ofertas; 23: calendário; 24: lâmpadas, pães e o caso do blasfemo." },
+            { "unit": "G. Terra, liberdade e aliança", "reference": "Levítico 25:1–26:46", "description": "25: ano sabático e jubileu; 26: bênçãos, maldições, confissão e restauração." },
+            { "unit": "H. Apêndice sobre votos e consagrações", "reference": "Levítico 27:1–34", "description": "Avaliação e resgate de pessoas, animais, casas, campos e dízimos." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "theology",
+      "title": "VIII. Teologia do livro",
+      "intro": "A teologia de Levítico é comunicada por ritos, distinções e fórmulas. Nos subtópicos seguintes, os três níveis (dado, inferência e julgamento confessante) são mantidos distintos.",
+      "subsections": [
+        {
+          "title": "8.1. Doutrina de Deus",
+          "content": [
+            "Dado textual: o núcleo é a declaração “sereis santos, porque eu sou santo” (קְדֹשִׁים תִּהְיוּ כִּי קָדוֹשׁ אֲנִי, qədōšîm tihyû kî qādôš ʾănî; 19:2; cf. 11:44–45; 20:26). O Deus santo habita no meio do povo (26:11–12), manifesta-se em glória e fogo (9:23–24) e julga o culto arbitrário (10:2–3). A repetição de “eu sou o Senhor” ancora deveres cultuais e sociais na identidade divina.",
+            "Inferência teológica: santidade envolve separação, pureza moral e pertencimento, sem reduzir-se a nenhum deles. Julgamento confessante: transcendência e proximidade são inseparáveis; a graça toma a iniciativa de habitar e de prover o meio de acesso, de modo que o sistema não é técnica humana para aplacar um deus relutante, pois o sangue é dado pelo próprio Senhor (17:11)."
+          ]
+        },
+        {
+          "title": "8.2. Cristologia e messianologia",
+          "content": [
+            "Dado textual: Levítico não contém oráculo sobre um rei ou redentor vindouro, e o termo מָשִׁיחַ (māšîaḥ), “ungido”, designa o sacerdote em função (4:3, 5, 16; 6:22). Falar de profecia messiânica direta aqui seria ultrapassar a evidência.",
+            "Julgamento confessante: a cristologia do livro é tipológica e autorizada sobretudo por Hebreus, que apresenta Cristo como sumo sacerdote e sacrifício definitivo (Hb 7–10). A tipologia mantém a realidade histórica da instituição e reconhece escalada: repetição contra unicidade, santuário terreno contra celestial, sacerdote pecador contra o Filho sem pecado. O desenvolvimento ocorre na seção IX."
+          ]
+        },
+        {
+          "title": "8.3. Pneumatologia",
+          "content": [
+            "Dado textual: o livro não menciona o Espírito de Deus, e o próprio substantivo רוּחַ (rûaḥ) não ocorre em seu texto hebraico; onde traduções falam em “espírito” de médiuns (por exemplo, 20:27), o hebraico traz אוֹב (ʾôb). Essa ausência deve ser declarada, não preenchida.",
+            "Inferência e julgamento: a unção com óleo (8:12, 30) e o fogo que procede do Senhor (9:24) indicam que a capacitação e a aceitação do culto vêm de Deus, mas não constituem ensino pneumatológico explícito. Numa leitura canônica, a santificação que Levítico exige (“eu sou o Senhor que vos santifico”, 20:8) é realizada na nova aliança pela obra do Espírito (1Pe 1:2, 15–16); trata-se de síntese bíblico-teológica, não de exegese de Levítico isoladamente."
+          ]
+        },
+        {
+          "title": "8.4. Soteriologia: expiação, fé e responsabilidade",
+          "content": [
+            "Dado textual: o verbo central é כִּפֶּר (kippēr), “fazer expiação”, frequentemente seguido do resultado וְנִסְלַח לוֹ (wənislaḥ lô), “e ser-lhe-á perdoado” (4:20, 26, 31, 35). O ofertante impõe a mão sobre a vítima (1:4; 4:4); há confissão (5:5; 16:21; 26:40) e, nos casos de dano, restituição com acréscimo (6:1–7). Lv 17:11 liga a expiação à vida (נֶפֶשׁ, nepeš) que está no sangue. Os sacrifícios de purificação tratam primariamente de faltas inadvertidas e impurezas, embora 6:1–7 e 16:21 (“todas as suas transgressões”) alcancem atos deliberados.",
+            "Disputa léxica: Milgrom entende a ḥaṭṭāʾt como oferta de “purificação”, que limpa sobretudo o santuário; Sklar argumenta que kippēr reúne resgate (cf. כֹּפֶר, kōper) e purificação; Kiuchi enfatiza o papel do sacerdote em assumir a culpa. A posição aqui adotada acolhe a dupla dimensão de Sklar e sustenta a substituição penal como inferência teológica apoiada pelo conjunto (imposição de mãos, morte, transferência em 16:21–22 e Is 53), reconhecendo que o gesto de impor a mão, por si, admite leituras de identificação ou de posse.",
+            "Monergismo e sinergismo: o texto não formula a controvérsia. Mostra que a provisão é inteiramente de Deus e que seu benefício envolve resposta: no Dia da Expiação o sacerdote age pelo povo, e quem não se “aflige” é eliminado (23:29). Julgamento arminiano clássico: a graça precede e capacita (graça preveniente), a resposta de fé não é meritória, e é possível resisti-la; a expiação provida para toda a congregação não se aplica salvificamente de modo automático. A leitura reformada (por exemplo, a tradição de Calvino e, na teologia contemporânea, autores que ligam expiação definida ao sacerdócio por um povo determinado) observa que o sumo sacerdote leva os nomes e expia os pecados de Israel, não das nações. O argumento tem peso quanto à orientação pactual do rito; é considerado insuficiente porque a comunidade coberta inclui membros que podem ser eliminados, o que distingue provisão coletiva de salvação individual assegurada, e porque o Novo Testamento declara o alcance universal da propiciação (1Jo 2:2; 1Tm 2:4–6). A transposição do rito nacional para a ordem da salvação pessoal é, em ambas as posições, inferência, e não dado do texto."
+          ]
+        },
+        {
+          "title": "8.5. Eclesiologia e a relação Israel–Igreja",
+          "content": [
+            "Dado textual: os destinatários são Israel, nação com terra, sacerdócio hereditário e sanções civis. A palavra “igreja” e a realidade do corpo de judeus e gentios em Cristo não estão no horizonte do livro.",
+            "Julgamento dispensacionalista revisado (na linha de Ryrie, Walvoord e Pentecost): a Igreja não é Israel, e a lei mosaica, como unidade pactual, não a governa (Rm 6:14; 10:4; Hb 8:13); seus princípios, porém, instruem (1Co 10:11; 2Tm 3:16), e o Novo Testamento reafirma muitos deles. A tradição reformada distingue leis morais, cerimoniais e civis (Confissão de Westminster 19) e vê a Igreja como continuidade do povo de Deus. A distinção tríplice é heuristicamente útil, mas o texto entrelaça os três aspectos (o cap. 19 é exemplo claro), e a identificação sem resíduo entre Israel e Igreja não faz justiça às promessas territoriais de 26:42–45 nem a Rm 11:25–29. O dispensacionalismo progressivo (Blaising, Bock) admite maior sobreposição já inaugurada; difere da posição revisada aqui adotada e merece leitura."
+          ]
+        },
+        {
+          "title": "8.6. Escatologia",
+          "content": [
+            "Dado textual: Lv 26 prevê, para a desobediência, disciplina em etapas sétuplas, dispersão entre as nações e desolação da terra, que então “gozará os seus sábados” (26:34–35, 43); prevê também confissão, lembrança da aliança com Jacó, Isaque e Abraão, e da terra (26:40–45). O capítulo não data a restauração nem descreve arrebatamento, tribulação ou milênio.",
+            "Daniel 9: Daniel medita nos setenta anos de Jeremias e confessa nos termos da maldição mosaica (Dn 9:2–19); 2Cr 36:21 une explicitamente os setenta anos aos sábados da terra. A resposta dos “setenta setes” (שָׁבֻעִים שִׁבְעִים, šāḇuʿîm šiḇʿîm; Dn 9:24) equivale a dez ciclos jubilares, o que sugere eco de Lv 25–26; é inferência forte, não citação. O texto de Qumran 11QMelquisedeque também associa jubileu, Dia da Expiação e a cronologia de Daniel. Julgamento futurista: as sessenta e nove semanas culminam no Messias, há um intervalo, e a septuagésima permanece futura, como tribulação de sete anos centrada em Israel. Preteristas situam seu cumprimento no século II a.C. (leitura crítica) ou na obra de Cristo e na queda de Jerusalém; amilenistas tendem a lê-la como consumada em Cristo ou como símbolo da era presente. A objeção de que o intervalo não é expresso é séria; o futurista responde com a sequência de Dn 9:26, que coloca eventos após as sessenta e nove semanas e antes da septuagésima, e com o uso de Dn 9:27 em Mt 24:15.",
+            "Festas e jubileu: as festas da primavera (Páscoa, primícias, semanas) encontram no Novo Testamento correspondências com a morte, a ressurreição de Cristo e Pentecostes (1Co 5:7; 15:20; At 2). Na tipologia dispensacionalista, trombetas, expiação e tabernáculos apontam para o reajuntamento, a conversão nacional de Israel (cf. Zc 12:10–13:1) e o reino (Zc 14:16); isso é construção canônica, não sentido declarado de Lv 23. O arrebatamento pretribulacional não se extrai de Levítico, nem das trombetas; a doutrina é sustentada, na posição adotada, a partir de textos neotestamentários (1Ts 4:13–18; 5:9; Ap 3:10), cuja interpretação também é disputada.",
+            "Milênio e juízo: o jubileu fornece vocabulário de restauração (דְּרוֹר, dərôr, “liberdade”, 25:10; cf. Is 61:1; Lc 4:18–19). A leitura pré-milenista espera cumprimento histórico das promessas a Israel no reino de mil anos (Ap 20:1–6), seguido do juízo final (Ap 20:11–15). Amilenistas (Vos, Beale) entendem terra e jubileu consumados em Cristo e na nova criação; idealistas veem padrões permanentes; a posição adotada considera essas leituras insuficientes quando dissolvem o destinatário étnico-nacional de 26:44–45, embora concorde que a nova criação é o horizonte último. Os sacrifícios de Ez 40–48 são entendidos por muitos dispensacionalistas como memoriais, sem valor expiatório concorrente com a cruz; a dificuldade de que Ezequiel emprega linguagem de expiação permanece real e não deve ser minimizada."
+          ]
+        },
+        {
+          "title": "8.7. Ética",
+          "content": [
+            "Dado textual: a santidade abrange honra aos pais, sábado, provisão para o pobre, honestidade, salário pontual, proteção do surdo e do cego, imparcialidade, proibição de vingança, amor ao próximo (19:18) e ao estrangeiro (19:34), justiça comercial (19:35–36) e limites sexuais (18; 20), entre os quais a proibição de relações entre homens (18:22; 20:13). O vocabulário de “abominação” (תּוֹעֵבָה, tôʿēbâ) marca várias dessas condutas.",
+            "Julgamento confessante: a ética levítica nasce da redenção e do caráter de Deus. Para o cristão, vale conforme reafirmada e cumprida no Novo Testamento, sem que se importem as penas civis de Israel; a teonomia, que as transfere ao Estado moderno, ignora a especificidade pactual. No outro extremo, descartar todo o livro como cerimonial ignora o uso apostólico (1Pe 1:16; Tg 5:4; Rm 13:9). Intérpretes revisionistas restringem 18:22 a contextos cultuais ou de coerção; a redação geral do versículo e sua posição entre uniões proibidas não favorecem essa restrição, embora a aplicação pastoral exija a mesma seriedade para os deveres de justiça e compaixão do cap. 19."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "christ_in_book",
+      "title": "IX. Cristo no livro",
+      "content": [
+        "Nenhum versículo de Levítico é citado no Novo Testamento como predição direta do Messias. As correspondências são tipológicas, e convém graduá-las: explícitas, quando o Novo Testamento as estabelece; prováveis, quando há apoio conceitual ou alusão; e homiléticas, quando dependem de semelhança de detalhes. O holocausto, a oferta de cereais e a de paz receberam na pregação evangélica correlações minuciosas (farinha, azeite, incenso, gordura) que o texto apostólico não autoriza e que não devem ser ensinadas como sentido do livro.",
+        "Quanto ao cumprimento, distinguem-se o já realizado (sacrifício e sacerdócio de Cristo, perfeitos e irrepetíveis, Hb 9:11–14; 10:10–14) e o que a posição futurista espera (a aplicação nacional a Israel e a restauração associada ao reino). A leitura preterista plena, que encerra em 70 d.C. todo o alcance escatológico, não explica a esperança de Hb 9:28 pelo reaparecimento do sumo sacerdote, figura que evoca a saída do santuário no Dia da Expiação."
+      ],
+      "subsections": [
+        {
+          "title": "9.1. Rastreio tipológico",
+          "items": [
+            { "unit": "Sacrifício de purificação e sangue", "reference": "Lv 4; 17:11 → Rm 8:3; Hb 9:22; 13:11–12", "description": "Explícito em Hebreus; cumprimento realizado na cruz." },
+            { "unit": "Dia da Expiação", "reference": "Lv 16 → Hb 9:6–28", "description": "Explícito; entrada no santuário celestial já realizada; aparecimento futuro (Hb 9:28). O bode para Azazel como figura da remoção do pecado é inferência provável." },
+            { "unit": "Sumo sacerdote", "reference": "Lv 8; 16; 21 → Hb 4:14–5:10; 7", "description": "Explícito, por contraste: Cristo é da ordem de Melquisedeque, não de Arão." },
+            { "unit": "Páscoa e primícias", "reference": "Lv 23:5, 9–14 → 1Co 5:7; 15:20, 23", "description": "Explícito quanto a Cristo como Páscoa e primícias." },
+            { "unit": "Jubileu", "reference": "Lv 25 → Is 61:1–2; Lc 4:18–21", "description": "Alusão mediada por Isaías; inauguração no ministério de Jesus e, na leitura futurista, consumação no reino." },
+            { "unit": "Resgatador", "reference": "Lv 25:25, 47–49", "description": "O גֹּאֵל (gōʾēl), parente resgatador, oferece analogia provável para a redenção; não é predição." },
+            { "unit": "Purificação do leproso", "reference": "Lv 14 → Mc 1:40–45", "description": "Jesus purifica pelo toque e envia ao sacerdote; a narrativa mostra autoridade superior, sem transformar a enfermidade em alegoria obrigatória do pecado." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "history_of_interpretation",
+      "title": "X. O livro na história da interpretação",
+      "content": [
+        "Na recepção antiga e apostólica, Lv 19:18 torna-se síntese ética (Mt 22:39; Rm 13:9; Gl 5:14; Tg 2:8); Lv 18:5 entra na argumentação de Paulo sobre lei e fé (Rm 10:5; Gl 3:12); Lv 11:44 e 19:2 fundamentam a exortação de 1Pe 1:16; Hebreus oferece a releitura mais extensa do culto. O judaísmo, por sua vez, desenvolve o livro no Sifra, no Levítico Rabbá e em grande parte das ordens Qodashim e Toharot, e, após 70 d.C., preserva o estudo dos sacrifícios como forma de piedade. Rashi e Nahmânides permanecem indispensáveis, o segundo dando atenção ao sentido teológico das ofertas.",
+        "Na Patrística, Orígenes (Homilias sobre Levítico, conservadas sobretudo na versão latina de Rufino) lê os ritos em chave espiritual e alegórica; Cirilo de Alexandria segue orientação cristológica semelhante em Sobre a adoração em espírito e em verdade e nos Glaphyra; Agostinho (Questões sobre o Heptateuco) e Teodoreto de Ciro tratam dificuldades pontuais; Hesíquio de Jerusalém é associado a um comentário contínuo preservado em latim. No período medieval, Radulfo de Flaix produziu extenso comentário, e Tomás de Aquino ofereceu uma teoria das leis cerimoniais e judiciais (Suma Teológica I–II, qq. 98–105).",
+        "A Reforma recoloca o peso no sentido literal sem abandonar a tipologia: Calvino dispõe a legislação em sua Harmonia dos quatro últimos livros de Moisés (1563). A ortodoxia protestante cultivou a comparação entre ritos e antítipos, por vezes com excesso de detalhe. No século XIX, o avivamento evangélico escocês produziu o comentário devocional de Andrew Bonar (1846), e S. H. Kellogg (1891) uniu exposição e apologética. A hermenêutica dispensacionalista popular, difundida pela Bíblia de referência de Scofield, enfatizou tipos e o calendário profético das festas, contribuição que a erudição revisada precisa disciplinar.",
+        "Na erudição contemporânea, a crítica das fontes e da redação (Wellhausen, Knohl, Nihan) convive com estudos rituais e antropológicos (Douglas, Gorman), comparativos (Wright, Gane) e retóricos (Watts). Milgrom, a partir de uma tradição judaica, reabilitou a coerência intelectual do sistema sacerdotal. A interpretação católica recente combina método histórico-crítico e leitura tipológica eclesial e litúrgica. Entre evangélicos, Wenham, Hartley, Sklar e Morales demonstram que o livro pode ser lido com rigor filológico e interesse teológico."
+      ]
+    },
+    {
+      "id": "textual_interpretive_problems",
+      "title": "XI. Problemas de texto e de interpretação",
+      "content": [
+        "Dado textual: o texto de Levítico é, no conjunto, bem preservado. Entre os testemunhos antigos estão 11QpaleoLevᵃ (11Q1), em escrita paleo-hebraica; 4Q23 (4QLev-Numᵃ) e 4Q24–4Q26b (manuscritos hebraicos de Levítico); 4Q119 e 4Q120, em grego, este último notável por representar o nome divino como ΙΑΩ; 4Q156, fragmento aramaico com porções de Lv 16; fragmentos de Massada; e o rolo carbonizado de En-Gedi, lido por tomografia e publicado em 2016, cujo texto consonantal preservado nos caps. 1–2 coincide com o massorético. O Pentateuco Samaritano e a Septuaginta completam o quadro.",
+        "Uma variante exegeticamente significativa ocorre em 17:4. O Texto Massorético censura quem abate um animal sem trazê-lo à Tenda; 4QLevᵈ (4Q26), o Pentateuco Samaritano e a Septuaginta trazem texto mais longo, que especifica a finalidade de oferecê-lo como sacrifício. A forma longa pode preservar leitura antiga perdida por salto do olho ou ser expansão harmonizadora com Dt 12:15–21, que permite o abate profano. A decisão é disputada; a variante mostra que escribas antigos já percebiam o problema."
+      ],
+      "subsections": [
+        {
+          "title": "11.1. Cruzes interpretativas",
+          "content": [
+            "Lv 10:16–20: Moisés censura os filhos sobreviventes de Arão por não comerem a oferta; Arão alega as circunstâncias do dia, e Moisés aceita. O texto não explica se o motivo foi luto, temor de impureza ou outro, e as propostas permanecem inferências.",
+            "Lv 16:8, 10, 26, עֲזָאזֵל (ʿăzāʾzēl): as opções são (a) “bode que se vai”, apoiada por versões antigas (LXX com ἀποπομπαῖος; Vulgata, caper emissarius); (b) lugar escarpado ou ermo, presente na tradição rabínica; (c) nome de um ser do deserto, favorecido pelo paralelismo “para o Senhor” / “para Azazel” e por 1 Enoque. A terceira é filologicamente forte; não implica sacrifício a demônio, pois o animal não é imolado e Lv 17:7 proíbe tal culto.",
+            "Lv 17:11: a construção בַּנֶּפֶשׁ (bannepeš) pode indicar que o sangue expia “por meio da vida” ou “em troca da vida”. A leitura de resgate é plausível e harmoniza com o contexto; o alcance do versículo (todos os sacrifícios ou a proibição de comer sangue em sacrifícios de paz, como sustenta Milgrom) é debatido.",
+            "Lv 18:5: “o homem que os cumprir viverá por eles”. No contexto, trata-se da vida abençoada do povo já redimido; Paulo o contrapõe à justiça da fé quando a lei é tomada como base de justificação (Rm 10:5–6; Gl 3:12). A harmonização responsável distingue a função do texto na aliança do argumento paulino contra o uso soteriológico da obediência, sem acusar um autor de corrigir o outro.",
+            "Lv 23:11, 15, מִמָּחֳרַת הַשַּׁבָּת (mimmāḥŏrat haššabbāt), “no dia seguinte ao sábado”: fariseus e rabinos entenderam o dia após o primeiro dia da festa; outros grupos, o dia após o sábado semanal. A tipologia da ressurreição no primeiro dia da semana favorece a segunda leitura para alguns, mas argumento cristológico não decide sozinho a filologia.",
+            "Sacrifício e perdão: Levítico declara que o pecador é perdoado (4:31), e Hebreus afirma que o sangue de touros e bodes não pode remover pecados (10:4). O perdão era real na ordem da aliança e fundado, segundo a fé cristã, na obra futura de Cristo (Rm 3:25; Hb 9:15); o rito não possuía eficácia autônoma.",
+            "Relação com outros livros: as leis de servidão de Lv 25:39–46 não se sobrepõem de modo simples às de Êx 21:2–11 e Dt 15:12–18. Uma harmonização distingue a libertação no sétimo ano da proteção jubilar do israelita que perdeu o patrimônio; a crítica vê estratos legais distintos. Deve-se notar, sem atenuação, que 25:44–46 permite a posse permanente de escravos estrangeiros, regulação situada na ordem de Israel que não constitui ideal nem autorização para a escravidão moderna. Há ainda diferenças entre Lv 21:14 e Ez 44:22 quanto ao casamento sacerdotal com viúvas, que futuristas explicam pela nova ordem do templo e críticos pela evolução das normas; nenhuma das explicações elimina toda a dificuldade."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "annotated_bibliography",
+      "title": "XII. Bibliografia comentada",
+      "content": [
+        "A seleção, registrada no campo “bibliography”, reúne quatorze títulos em dois grupos. A classificação descreve a orientação predominante e não a qualidade: há erudição crítica em autores confessionais e sensibilidade teológica em autores críticos. Alguns autores do primeiro grupo são reformados ou não dispensacionalistas e são indicados pelo valor exegético, não por concordância com a posição desta introdução.",
+        "Para o estudante, recomenda-se começar por Wenham ou Sklar, avançar para Milgrom nas questões filológicas e rituais, e ler Nihan ou Knohl para conhecer os argumentos críticos em sua forma mais forte. Dados editoriais e paginação devem ser conferidos na edição consultada antes de citação formal."
+      ]
+    },
+    {
+      "id": "conclusion",
+      "title": "Síntese",
+      "content": [
+        "Levítico ocupa o centro da Torá porque responde à pergunta que o final de Êxodo deixa aberta: como pode o Deus santo habitar entre pecadores sem os consumir? Sua resposta não é uma ascensão humana, mas uma provisão concedida: altar, sacerdócio, sangue, distinções e um dia anual de purificação, seguidos do chamado a refletir o caráter divino no campo, no mercado, na família e na adoração. Na economia redentiva, o livro forma o vocabulário sem o qual termos como expiação, sacerdote, santidade e resgate se esvaziam, e expõe tanto a gravidade da impureza quanto a iniciativa da graça. A repetição dos sacrifícios manifesta seu caráter provisório, que o Novo Testamento vê consumado em Cristo, sem apagar a história de Israel nem, na leitura aqui confessada, as promessas que Deus declara lembrar. Canônico por autoridade reconhecida e indispensável por função, Levítico ensina a Igreja, que não está sob seu regime pactual, a aproximar-se com confiança, reverência e vida santificada."
+      ]
+    }
+  ],
+  "bibliography": [
+    { "group": "conservador-confessional", "authors": ["Wenham, Gordon J."], "title": "The Book of Leviticus", "series": "New International Commentary on the Old Testament", "publisher": "Eerdmans", "year": 1979, "category": "Comentário exegético", "comment": "Exposição clara que integra forma, sentido e uso cristão, excelente porta de entrada." },
+    { "group": "conservador-confessional", "authors": ["Hartley, John E."], "title": "Leviticus", "series": "Word Biblical Commentary 4", "publisher": "Word Books", "year": 1992, "category": "Comentário exegético", "comment": "Trabalho técnico com forte atenção ao texto hebraico e à crítica das formas." },
+    { "group": "conservador-confessional", "authors": ["Rooker, Mark F."], "title": "Leviticus", "series": "New American Commentary 3A", "publisher": "Broadman & Holman", "year": 2000, "category": "Comentário exegético-teológico", "comment": "Defende a origem mosaica e relaciona o livro ao Novo Testamento de modo acessível." },
+    { "group": "conservador-confessional", "authors": ["Sklar, Jay"], "title": "Leviticus", "series": "Zondervan Exegetical Commentary on the Old Testament", "publisher": "Zondervan Academic", "year": 2023, "category": "Comentário exegético", "comment": "Análise detalhada e recente, informada pelos estudos do autor sobre kippēr." },
+    { "group": "conservador-confessional", "authors": ["Kiuchi, Nobuyoshi"], "title": "Leviticus", "series": "Apollos Old Testament Commentary 3", "publisher": "Apollos / InterVarsity Press", "year": 2007, "category": "Comentário exegético", "comment": "Oferece leituras originais sobre pecado, impureza e a função do sacerdote." },
+    { "group": "conservador-confessional", "authors": ["Ross, Allen P."], "title": "Holiness to the Lord: A Guide to the Exposition of the Book of Leviticus", "publisher": "Baker Academic", "year": 2002, "category": "Exposição", "comment": "Ponte útil entre exegese e pregação, com unidades expositivas bem delimitadas." },
+    { "group": "conservador-confessional", "authors": ["Morales, L. Michael"], "title": "Who Shall Ascend the Mountain of the Lord? A Biblical Theology of the Book of Leviticus", "series": "New Studies in Biblical Theology 37", "publisher": "InterVarsity Press", "year": 2015, "category": "Teologia bíblica", "comment": "Lê o livro pela teologia da presença divina, em perspectiva não dispensacionalista." },
+    { "group": "crítico-acadêmico", "authors": ["Milgrom, Jacob"], "title": "Leviticus 1–16; Leviticus 17–22; Leviticus 23–27", "series": "Anchor Bible 3, 3A, 3B", "publisher": "Doubleday", "year": "1991; 2000; 2001", "category": "Comentário exegético monumental", "comment": "Referência incontornável para filologia, ritual e comparação antiga." },
+    { "group": "crítico-acadêmico", "authors": ["Levine, Baruch A."], "title": "Leviticus", "series": "JPS Torah Commentary", "publisher": "Jewish Publication Society", "year": 1989, "category": "Comentário judaico", "comment": "Une análise histórica, linguística e recepção judaica em formato conciso." },
+    { "group": "crítico-acadêmico", "authors": ["Gerstenberger, Erhard S."], "title": "Leviticus: A Commentary", "series": "Old Testament Library", "publisher": "Westminster John Knox", "year": 1996, "category": "Comentário histórico-crítico", "comment": "Interpreta o material à luz da comunidade pós-exílica, representando posição contrária à adotada aqui." },
+    { "group": "crítico-acadêmico", "authors": ["Knohl, Israel"], "title": "The Sanctuary of Silence: The Priestly Torah and the Holiness School", "publisher": "Fortress Press", "year": 1995, "category": "Composição literária", "comment": "Argumenta que a escola de santidade é posterior à fonte sacerdotal e a editou." },
+    { "group": "crítico-acadêmico", "authors": ["Nihan, Christophe"], "title": "From Priestly Torah to Pentateuch: A Study in the Composition of the Book of Leviticus", "series": "Forschungen zum Alten Testament II/25", "publisher": "Mohr Siebeck", "year": 2007, "category": "Crítica da redação", "comment": "Reconstrução detalhada da formação do livro até a época persa." },
+    { "group": "crítico-acadêmico", "authors": ["Douglas, Mary"], "title": "Leviticus as Literature", "publisher": "Oxford University Press", "year": 1999, "category": "Antropologia e estudo literário", "comment": "Propõe leitura analógica em que a arquitetura do texto espelha o santuário." },
+    { "group": "crítico-acadêmico", "authors": ["Watts, James W."], "title": "Leviticus 1–10", "series": "Historical Commentary on the Old Testament", "publisher": "Peeters", "year": 2013, "category": "Comentário retórico e histórico", "comment": "Examina como a retórica ritual legitima instituições e textos." }
+  ],
+  "methodological_notes": [
+    "Distinguir dado textual, inferência histórico-crítica e julgamento teológico confessante.",
+    "A posição confessional desta introdução é arminiana clássica, pré-tribulacionista, dispensacionalista revisada e futurista; leituras rivais são identificadas como tais.",
+    "Não apresentar hipóteses de composição ou datação como consenso universal.",
+    "Paralelos com textos do antigo Oriente Próximo não demonstram automaticamente dependência literária direta.",
+    "Conferir os itens marcados com [VERIFICAR] antes da publicação.",
+    "A numeração de capítulos e versículos segue a das Bíblias em português; em Levítico 6 ela difere da numeração hebraica.",
+    "Conferir dados bibliográficos e paginação na edição efetivamente consultada; nenhuma página ou citação literal de autor moderno foi atribuída."
+  ]
+}
