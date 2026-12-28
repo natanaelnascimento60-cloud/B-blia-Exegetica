@@ -1,7 +1,7 @@
 /* Bíblia Teológica — service worker (guarda o app para abrir offline)
    O app se atualiza sozinho: ao abrir com internet, baixa a versão nova e ela aparece na abertura seguinte.
    Se quiser forçar a troca de todos os aparelhos, mude o número da versão abaixo. */
-const V='bt-v34',FONTS='bt-fonts',SHELL=['./','index.html','credos.json','orig_HEBS.txt','orig_HEBA.txt','orig_NA28G.txt','orig_TRG.txt','orig_F35G.txt','orig_SEFER.txt','orig_BOLSNT.txt','orig_F35PT.txt','manifest.webmanifest','icons/icon-192.png','icons/icon-512.png','icons/maskable-512.png','icons/apple-touch-icon.png','icons/favicon-32.png'];
+const V='bt-v36',FONTS='bt-fonts',SHELL=['./','index.html','credos.json','orig_HEBS.txt','orig_HEBA.txt','orig_NA28G.txt','orig_TRG.txt','orig_F35G.txt','orig_SEFER.txt','orig_BOLSNT.txt','orig_F35PT.txt','manifest.webmanifest','icons/icon-192.png','icons/icon-512.png','icons/maskable-512.png','icons/apple-touch-icon.png','icons/favicon-32.png'];
 self.addEventListener('install',e=>{e.waitUntil((async()=>{const c=await caches.open(V);
  await Promise.all(SHELL.map(async u=>{try{const r=await fetch(new Request(u,{cache:'reload'}));if(r.ok)await c.put(u,r)}catch(x){}}));   /* um arquivo ausente não impede a instalação */
  self.skipWaiting()})())});
